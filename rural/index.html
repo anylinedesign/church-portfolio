@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>너른들녘교회 | 모시러 가겠습니다, 예배드리러 오세요</title>
+<meta name="description" content="마을마다 차가 가는 시골 교회입니다. 주일 예배 오전 11시. 우리 마을 차 타는 곳과 시간을 큰 글씨로 보여 드립니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F6F1E4">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="너른들녘교회 | 모시러 가겠습니다, 예배드리러 오세요">
+<meta property="og:description" content="주일 예배 오전 11시. 여섯 마을에 교회 차가 갑니다.">
+<meta property="og:image" content="assets/img/hero-poster.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  document.documentElement.classList.add('js');
+  if (matchMedia('(prefers-reduced-motion: no-preference)').matches) document.documentElement.classList.add('motion');
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top" id="top">
+  <a class="logo" href="#hero" aria-label="너른들녘교회 처음으로">너른들녘교회</a>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a href="#bus">교회 차</a>
+    <a href="#worship">예배</a>
+    <a href="#word">말씀</a>
+    <a href="#year">한 해</a>
+    <a href="#come">오시는 길</a>
+  </nav>
+  <button class="bigger js-only" id="bigger" type="button" aria-pressed="false">글씨 크게</button>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <div class="film">
+      <video id="heroVideo" muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/video/hero.mp4" type="video/mp4"></video>
+    </div>
+    <div class="hero-in">
+      <h1 id="heroTitle">모시러 가겠습니다. <br>예배드리러 오세요</h1>
+      <p>주일 오전 11시 예배에 맞춰 <br>여섯 마을에 교회 차가 갑니다.</p>
+      <a class="call" href="tel:020000000"><small>차 부르기, 무엇이든 묻기</small>02-000-0000</a>
+    </div>
+    <button class="film-toggle" id="filmToggle" type="button" hidden>영상 멈춤</button>
+  </section>
+
+  <section class="verse" aria-label="우리 교회의 말씀">
+    <blockquote data-rise>눈물을 흘리며 씨를 뿌리는 자는 <br>기쁨으로 거두리로다</blockquote>
+    <p data-rise>시편 126편 5절 <small>개역한글</small></p>
+  </section>
+
+  <section class="bus" id="bus" aria-labelledby="busTitle">
+    <h2 id="busTitle" data-rise>어느 마을에 사세요?</h2>
+    <p class="bus-lead js-only" data-rise>마을 이름을 누르면 차 타는 곳과 시간이 크게 나옵니다.</p>
+    <div class="villages js-only" id="villages" role="group" aria-label="마을 고르기"></div>
+    <div class="ticket js-only" id="ticket" role="status"></div>
+    <div class="bus-table" id="busTable">
+      <table>
+        <caption class="sr">주일 교회 차 시간표</caption>
+        <thead><tr><th scope="col">마을</th><th scope="col">타는 곳</th><th scope="col">타는 시간</th><th scope="col">기사</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">물방아거리</th><td>정미소 앞 의자</td><td>9:50</td><td>박용구 집사</td></tr>
+          <tr><th scope="row">감나무골</th><td>마을회관 마당</td><td>10:00</td><td>박용구 집사</td></tr>
+          <tr><th scope="row">솔고개</th><td>고개 아래 버스 정류장</td><td>10:10</td><td>박용구 집사</td></tr>
+          <tr><th scope="row">윗말</th><td>느티나무 평상</td><td>10:05</td><td>김성례 권사</td></tr>
+          <tr><th scope="row">아랫말</th><td>보건진료소 앞</td><td>10:15</td><td>김성례 권사</td></tr>
+          <tr><th scope="row">장터</th><td>농협 옆 큰길</td><td>10:25</td><td>김성례 권사</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="bus-note">돌아가는 차는 점심을 드시고 오후 1시에 떠납니다. 집 앞까지 가야 하시면 토요일까지 전화 주세요. 비나 눈이 오는 날에는 모든 집 앞으로 갑니다.</p>
+  </section>
+
+  <section class="worship" id="worship" aria-labelledby="worshipTitle">
+    <figure><img src="assets/img/worship.jpg" width="1344" height="756" alt="들녘이 보이는 작은 예배당에 앉아 설교를 듣는 어르신들" loading="lazy"></figure>
+    <div class="worship-in">
+      <h2 id="worshipTitle" data-rise>예배 시간</h2>
+      <dl class="hours">
+        <div data-rise><dt>주일 예배</dt><dd><b>오전 11시</b>찬송할 때만 일어섭니다. 힘드시면 계속 앉아 계세요.</dd></div>
+        <div data-rise><dt>주일 점심</dt><dd><b>낮 12시</b>밥과 국을 넉넉히 합니다. 처음 오신 날도 드시고 가세요.</dd></div>
+        <div data-rise><dt>수요 예배</dt><dd><b>저녁 7시</b>농사철인 5월부터 9월까지는 저녁 8시에 모입니다.</dd></div>
+        <div data-rise><dt>새벽기도</dt><dd><b>새벽 5시</b>월요일부터 토요일까지. 예배당 문은 4시 반에 엽니다.</dd></div>
+      </dl>
+      <div class="flow">
+        <h3 data-rise>주일 예배는 이렇게 드립니다</h3>
+        <ol>
+          <li data-rise><b>찬송</b>오래 부르던 찬송가로 두 장</li>
+          <li data-rise><b>기도</b>아픈 분과 들에 있는 분의 이름을 부르며</li>
+          <li data-rise><b>말씀</b>성경을 다 같이 소리 내어 읽고 설교를 듣습니다</li>
+          <li data-rise><b>성찬</b>철이 바뀔 때마다, 못 나오신 분께는 댁으로</li>
+          <li data-rise><b>축도</b>목사님이 두 손을 들어 복을 빕니다</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="word" id="word" aria-labelledby="wordTitle">
+    <div class="word-text">
+      <h2 id="wordTitle" data-rise>돋보기 없이 <br>읽는 말씀</h2>
+      <p data-rise>의자마다 큰 글씨 성경이 있습니다. 그날 읽을 말씀은 달력만 한 종이에 따로 적어 드립니다. 집에 붙여 두고 한 주 동안 읽으세요.</p>
+      <p data-rise>설교는 25분입니다. 어려운 말은 풀어서 하고, 같은 말씀을 세 번 읽습니다. 귀가 어두우신 분께는 소리가 크게 들리는 이어폰을 드립니다.</p>
+      <a class="link" href="https://www.youtube.com/" target="_blank" rel="noopener" data-rise>유튜브 채널</a>
+    </div>
+    <figure data-rise><img src="assets/img/bible.jpg" width="1248" height="832" alt="무릎 위에 펼친 큰 글씨 성경을 붙든 농부의 손" loading="lazy"></figure>
+  </section>
+
+  <section class="year" id="year" aria-labelledby="yearTitle">
+    <div class="year-head">
+      <h2 id="yearTitle" data-rise>농사도 예배로 <br>시작하고 예배로 마칩니다</h2>
+    </div>
+    <ol class="seasons">
+      <li data-rise><figure><img src="assets/img/sow.jpg" width="1248" height="832" alt="못자리 논에서 함께 모를 심는 목사와 어르신들" loading="lazy"></figure><div><h3>봄, 씨 뿌리는 날 기도</h3><p>볍씨와 모종을 강단 앞에 놓고 기도합니다. 목사님도 장화를 신고 논에 들어갑니다.</p></div></li>
+      <li data-rise><figure><img src="assets/img/summer.jpg" width="1248" height="832" alt="느티나무 평상에서 수박을 나누는 할머니와 손주들" loading="lazy"></figure><div><h3>여름, 맥추감사주일</h3><p>첫 보리와 감자를 가져옵니다. 방학한 손주들까지 모여 예배당이 가장 시끄러운 때입니다.</p></div></li>
+      <li data-rise><figure><img src="assets/img/harvest.jpg" width="1248" height="832" alt="쌀과 감과 호박을 강단 앞에 놓고 드리는 추수감사 예배" loading="lazy"></figure><div><h3>가을, 추수감사주일</h3><p>한 해 거둔 것을 강단 앞에 쌓습니다. 예배가 끝나면 홀로 사시는 집부터 나눕니다.</p></div></li>
+      <li data-rise><figure><img src="assets/img/winter.jpg" width="1248" height="832" alt="교회 마당에서 함께 김장하는 교인들" loading="lazy"></figure><div><h3>겨울, 성탄과 김장</h3><p>대림절 첫 주에 삼백 포기를 담급니다. 성탄 전날에는 집집마다 찾아가 노래를 부릅니다.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="pastor" aria-labelledby="pastorTitle">
+    <figure class="p1" data-rise><img src="assets/img/pastor.jpg" width="895" height="1120" alt="감나무 앞에서 성경을 들고 웃는 목사" loading="lazy"></figure>
+    <div class="pastor-text">
+      <h2 id="pastorTitle" data-rise>못 오시면 <br>제가 가겠습니다</h2>
+      <p data-rise>화요일과 목요일에는 댁으로 찾아갑니다. 말씀 한 절 읽고, 손잡고 기도하고, 전구도 갈아 드립니다. 교회에 안 다니셔도 괜찮습니다.</p>
+      <p class="sign" data-rise>담임목사 조한결</p>
+      <figure class="p2" data-rise><img src="assets/img/visit.jpg" width="1248" height="832" alt="시골집 툇마루에서 어르신의 손을 잡고 기도하는 목사" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="creed" aria-labelledby="creedTitle">
+    <h2 id="creedTitle" data-rise>우리가 믿는 것</h2>
+    <ul>
+      <li data-rise>하나님이 땅과 비와 햇빛을 지으시고, 우리를 지으셨습니다.</li>
+      <li data-rise>예수님이 우리 죄를 지고 십자가에서 죽으셨고, 다시 살아나셨습니다.</li>
+      <li data-rise>성령님이 오늘도 말씀으로 우리를 붙드십니다.</li>
+    </ul>
+    <p data-rise>주일마다 사도신경을 함께 외웁니다. 소속 교단: 교단 이름이 들어갈 자리</p>
+  </section>
+
+  <section class="child" aria-labelledby="childTitle">
+    <figure data-rise><img src="assets/img/call.jpg" width="1248" height="832" alt="도시의 집에서 어머니와 영상통화를 하며 웃는 딸" loading="lazy"></figure>
+    <div>
+      <h2 id="childTitle" data-rise>멀리 계신 <br>자녀분께</h2>
+      <p data-rise>부모님이 주일에 안 나오시면 그날 오후에 저희가 들러 봅니다. 연락처를 남겨 두시면 안부를 문자로 알려 드려요.</p>
+      <ul data-rise>
+        <li>부모님 댁에 교회 차가 가는지 묻기</li>
+        <li>예배를 휴대폰으로 함께 보기</li>
+        <li>병원 가시는 날 차편 부탁하기</li>
+      </ul>
+      <a class="link" href="https://pf.kakao.com/" target="_blank" rel="noopener" data-rise>카카오톡으로 이야기하기</a>
+    </div>
+  </section>
+
+  <section class="come" id="come" aria-labelledby="comeTitle">
+    <h2 id="comeTitle">길을 모르시면 <br>전화만 주세요</h2>
+    <a class="come-call" href="tel:020000000">02-000-0000</a>
+    <div class="come-row">
+      <p><b>들녘길 45</b>장터 농협에서 감나무골 쪽으로 차로 4분. 하얀 종탑이 보이면 다 오신 겁니다. 마당에 차 서른 대가 들어갑니다.</p>
+      <ul>
+        <li><a href="https://map.naver.com/" target="_blank" rel="noopener">네이버 길찾기</a></li>
+        <li><a href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡 문의</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><b>너른들녘교회</b> 들녘길 45 · 02-000-0000 · 담임목사 조한결</p>
+  <p>포트폴리오용 가상 교회입니다. 교회 이름, 인물, 마을, 주소, 연락처는 실제가 아니며 사진과 영상은 AI로 만들었습니다. 성경 본문은 개역한글판입니다.</p>
+</footer>
+
+<a class="call-bar" id="callBar" href="tel:020000000">전화하기</a>
+<script src="assets/js/main.js" defer onerror="document.documentElement.classList.remove('js', 'motion')"></script>
+</body>
+</html>

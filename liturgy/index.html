@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>고요한뜰교회 | 가만히 있어 하나님을 만나는 예배</title>
+<meta name="description" content="침묵과 순서가 있는 예배를 드립니다. 주일 오전 10시 30분. 오늘의 절기와 예배 순서, 앉고 서는 때를 미리 안내합니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FAF8F3">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="고요한뜰교회 | 가만히 있어 하나님을 만나는 예배">
+<meta property="og:description" content="침묵과 순서가 있는 예배. 주일 오전 10시 30분.">
+<meta property="og:image" content="assets/img/hero-poster.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  document.documentElement.classList.add('js');
+  if (matchMedia('(prefers-reduced-motion: no-preference)').matches) document.documentElement.classList.add('motion');
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top" id="top">
+  <a class="logo" href="#hero" aria-label="고요한뜰교회 처음으로">고요한뜰교회</a>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a href="#season">오늘의 절기</a>
+    <a href="#order">예배 순서</a>
+    <a href="#prayer">함께 읽는 기도</a>
+    <a href="#word">말씀</a>
+    <a href="#come">오시는 길</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <h1 id="heroTitle"><span>너희는 가만히 있어</span> <span>내가 하나님 됨을 알찌어다</span></h1>
+    <div class="arch">
+      <video id="heroVideo" muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/video/hero.mp4" type="video/mp4"></video>
+    </div>
+    <div class="hero-side">
+      <p class="hero-ref">시편 46편 10절 <small>개역한글</small></p>
+      <p class="hero-now js-only">지금은 <b data-season-name>교회력</b>입니다</p>
+      <dl>
+        <div><dt>주일 예배</dt><dd>오전 10시 30분</dd></div>
+        <div><dt>수요 저녁기도</dt><dd>오후 7시</dd></div>
+        <div><dt>오시는 곳</dt><dd>담쟁이길 8</dd></div>
+      </dl>
+      <button class="film-toggle" id="filmToggle" type="button" hidden>영상 멈춤</button>
+    </div>
+  </section>
+
+  <section class="silence" aria-label="예배를 시작하는 방법">
+    <p data-rise>우리 예배는 종소리 뒤에 <br>이 분 동안 아무 말도 하지 않는 것으로 <br>시작합니다.</p>
+  </section>
+
+  <section class="season" id="season" aria-labelledby="seasonTitle">
+    <div class="season-text">
+      <h2 id="seasonTitle" data-rise>교회의 달력은 <br>예수님의 삶을 따라갑니다</h2>
+      <p data-rise>기다리고, 태어나시고, 고난받으시고, 살아나시고, 성령을 보내신 때를 해마다 다시 지냅니다. 절기에 따라 강단의 천 색이 바뀝니다. <span class="js-only">이 페이지의 색도 오늘의 절기를 따릅니다.</span></p>
+    </div>
+    <div class="wheel js-only" id="wheel"></div>
+    <div class="season-now js-only" id="seasonNow" role="status"></div>
+    <ol class="season-list" id="seasonList">
+      <li data-key="advent" data-color="#5B3A78"><h3>대림절</h3><p class="when">성탄절 앞 네 주일</p><p class="color">보라</p><p>오실 주님을 기다립니다. 주일마다 초를 하나씩 더 켭니다.</p><p class="read">이사야 40장을 함께 읽습니다.</p></li>
+      <li data-key="christmas" data-color="#84600F"><h3>성탄절</h3><p class="when">12월 25일부터 열이틀</p><p class="color">흰색과 금색</p><p>말씀이 사람이 되어 우리 가운데 오신 일을 기뻐합니다.</p><p class="read">요한복음 1장을 함께 읽습니다.</p></li>
+      <li data-key="epiphany" data-color="#2F6B4A"><h3>주현절</h3><p class="when">1월 6일부터 사순절 전까지</p><p class="color">초록</p><p>예수님이 누구신지 온 세상에 드러난 일을 되새깁니다.</p><p class="read">그해의 복음서를 처음부터 읽습니다.</p></li>
+      <li data-key="lent" data-color="#5B3A78"><h3>사순절</h3><p class="when">부활절 앞 사십 일(주일 제외)</p><p class="color">보라</p><p>십자가의 길을 따라 걷습니다. 할렐루야를 부르지 않고, 꽃을 놓지 않습니다.</p><p class="read">시편 51편으로 기도합니다.</p></li>
+      <li data-key="easter" data-color="#84600F"><h3>부활절</h3><p class="when">부활주일부터 오십 일</p><p class="color">흰색과 금색</p><p>그리스도께서 살아나셨습니다. 주일마다 “참으로 살아나셨습니다” 하고 답합니다.</p><p class="read">누가복음 24장을 함께 읽습니다.</p></li>
+      <li data-key="pentecost" data-color="#A8322A"><h3>성령강림절</h3><p class="when">부활절 뒤 오십 일째 주일</p><p class="color">빨강</p><p>성령이 오셔서 교회가 태어난 날입니다. 여러 나라 말로 성경을 읽습니다.</p><p class="read">사도행전 2장을 함께 읽습니다.</p></li>
+      <li data-key="ordinary" data-color="#2F6B4A"><h3>평상 절기</h3><p class="when">성령강림절 뒤부터 대림절 전까지</p><p class="color">초록</p><p>특별한 일이 없는 날에도 말씀은 자랍니다. 가장 길고 가장 평범한 때입니다.</p><p class="read">복음서를 차례로 읽습니다.</p></li>
+    </ol>
+  </section>
+
+  <section class="order" id="order" aria-labelledby="orderTitle">
+    <div class="order-head">
+      <h2 id="orderTitle" data-rise>예배는 네 걸음으로 <br>나아갑니다</h2>
+      <p data-rise>일흔 분쯤 걸립니다. 순서지에 모두 적혀 있으니 외우실 것은 없습니다. 몸이 불편하시면 끝까지 앉아 계셔도 됩니다.</p>
+      <p class="legend" data-rise><span class="stand">일어섭니다</span><span class="sit">앉습니다</span></p>
+      <figure data-rise><img src="assets/img/read.jpg" width="895" height="1120" alt="독서대에서 성경을 낭독하는 교인" loading="lazy"></figure>
+    </div>
+    <ol class="steps">
+      <li data-rise><h3>모입니다</h3><ul><li class="sit">종소리와 침묵</li><li class="stand">예배로 부르는 시편</li><li class="stand">찬송</li><li class="sit">죄의 고백과 용서의 말씀</li></ul></li>
+      <li data-rise><h3>말씀을 듣습니다</h3><ul><li class="sit">구약과 서신서 낭독</li><li class="stand">복음서 낭독</li><li class="sit">설교, 이어서 삼 분의 침묵</li><li class="stand">신앙고백</li></ul></li>
+      <li data-rise><h3>성찬을 나눕니다</h3><ul><li class="sit">세상과 이웃을 위한 기도</li><li class="stand">평화의 인사</li><li class="stand">감사기도와 주기도문</li><li class="sit">떡과 잔</li></ul></li>
+      <li data-rise><h3>세상으로 나갑니다</h3><ul><li class="stand">찬송</li><li class="stand">축복과 보냄</li></ul></li>
+    </ol>
+  </section>
+
+  <section class="table" aria-labelledby="tableTitle">
+    <figure class="table-1" data-rise><img src="assets/img/table.jpg" width="1152" height="864" alt="성찬대 위에서 떡을 드는 목사의 손" loading="lazy"></figure>
+    <div class="table-text">
+      <h2 id="tableTitle" data-rise>주일마다 <br>떡을 뗍니다</h2>
+      <p data-rise>귀로 들은 말씀을 손으로 받고 입으로 먹습니다. 세례를 받으신 분은 교단과 관계없이 함께하실 수 있습니다. 아직 받지 않으셨다면 두 손을 가슴에 모으고 나오세요. 축복해 드립니다.</p>
+    </div>
+    <figure class="table-2" data-rise><img src="assets/img/kneel.jpg" width="1152" height="864" alt="성찬대 앞에 나와 두 손으로 떡을 받는 교인들" loading="lazy"></figure>
+  </section>
+
+  <section class="prayer" id="prayer" aria-labelledby="prayerTitle">
+    <h2 id="prayerTitle" data-rise>함께 읽는 기도</h2>
+    <div class="litany">
+      <p data-rise><span>인도자</span>주님, 말이 많았던 한 주였습니다.</p>
+      <p class="all" data-rise><span>다 함께</span>이제 입을 다물고 주님 앞에 앉습니다.</p>
+      <p data-rise><span>인도자</span>듣고 싶은 말만 골라 들었습니다.</p>
+      <p class="all" data-rise><span>다 함께</span>주님의 말씀을 있는 그대로 듣게 하소서.</p>
+      <p data-rise><span>인도자</span>서둘러 답을 구했습니다.</p>
+      <p class="all" data-rise><span>다 함께</span>기다리는 동안에도 함께 계심을 믿습니다. 아멘.</p>
+    </div>
+    <p class="prayer-note" data-rise>주일 순서지에 실리는 기도입니다. 혼자 계신 자리에서도 읽어 보세요.</p>
+  </section>
+
+  <section class="word" id="word" aria-labelledby="wordTitle">
+    <figure data-rise><img src="assets/img/sermon.jpg" width="895" height="1120" alt="흰 예복에 보라색 영대를 두르고 독서대에서 설교하는 목사" loading="lazy"></figure>
+    <div class="word-text">
+      <h2 id="wordTitle" data-rise>본문은 목사가 <br>고르지 않습니다</h2>
+      <p data-rise>여러 교회가 함께 쓰는 성서정과를 따라 읽습니다. 세 해가 지나면 성경의 큰 줄기를 모두 듣게 됩니다. 목사도 피하고 싶은 본문 앞에 서야 합니다.</p>
+      <p data-rise>설교는 열다섯 분입니다. 짧게 전하고 오래 머뭅니다.</p>
+      <p class="sign" data-rise>담임목사 백은우</p>
+      <a class="link" href="https://www.youtube.com/" target="_blank" rel="noopener" data-rise>유튜브 채널</a>
+    </div>
+  </section>
+
+  <section class="creed" aria-labelledby="creedTitle">
+    <h2 id="creedTitle" data-rise>우리의 고백</h2>
+    <p data-rise>한 분 하나님, 만물을 지으신 아버지를 믿습니다.</p>
+    <p data-rise>우리를 위하여 사람이 되시고 십자가에 못 박히시고 <br>사흘 만에 부활하신 예수 그리스도를 믿습니다.</p>
+    <p data-rise>생명을 주시며 교회를 하나로 모으시는 성령을 믿습니다.</p>
+    <p class="creed-end" data-rise>주일에는 사도신경, 절기에는 니케아신경으로 고백합니다. 소속 교단: 교단 이름이 들어갈 자리</p>
+  </section>
+
+  <section class="yard" aria-labelledby="yardTitle">
+    <h2 id="yardTitle" data-rise>평일에도 뜰은 열려 있습니다</h2>
+    <div class="yard-grid">
+      <figure class="y1" data-rise><img src="assets/img/garden.jpg" width="1248" height="832" alt="단풍나무가 있는 작은 뜰을 성경을 들고 걷는 교인" loading="lazy"><figcaption><b>뜰</b>오전 9시부터 해 질 때까지. 말없이 걷는 곳입니다.</figcaption></figure>
+      <figure class="y2" data-rise><img src="assets/img/candle.jpg" width="895" height="1120" alt="낮의 흰 예배당에서 초에 불을 붙이는 손" loading="lazy"><figcaption><b>기도 초</b>누군가를 위해 초를 켜고 이름을 적어 두시면 수요일에 함께 기도합니다.</figcaption></figure>
+      <figure class="y3" data-rise><img src="assets/img/prayer.jpg" width="1152" height="864" alt="장의자에 앉아 조용히 기도하는 교인들" loading="lazy"><figcaption><b>예배실</b>평일 정오에 종을 칩니다. 십 분 동안 앉아 계시다 가셔도 됩니다.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="ask" aria-labelledby="askTitle">
+    <h2 id="askTitle" data-rise>처음 오시는 분께</h2>
+    <div>
+      <details><summary>순서를 몰라서 틀리면 어떡하나요?</summary><p>모두 순서지를 보고 합니다. 늦게 일어서도, 먼저 앉아도 아무도 돌아보지 않습니다.</p></details>
+      <details><summary>아이와 함께 가도 되나요?</summary><p>네. 침묵 시간에 아이 소리가 나도 괜찮습니다. 뒤편에 그림 순서지와 색연필이 있습니다.</p></details>
+      <details><summary>천주교 예배와 같은가요?</summary><p>개신교 교회입니다. 오래된 교회가 함께 써 온 예배 순서와 교회력을 따르기 때문에 닮은 점이 있습니다.</p></details>
+      <details><summary>언제 도착하면 좋을까요?</summary><p>10시 20분쯤이 좋습니다. 종이 울리면 문을 닫고 침묵합니다. 늦으셨다면 첫 찬송 때 들어오세요.</p></details>
+    </div>
+  </section>
+
+  <section class="come" id="come" aria-labelledby="comeTitle">
+    <h2 id="comeTitle">담쟁이 담을 따라 <br>천천히 오세요</h2>
+    <p><b>담쟁이길 8</b>전철역 2번 출구에서 걸어서 7분. 주차는 여덟 대만 됩니다. 되도록 걸어오시기를 권합니다.</p>
+    <ul>
+      <li><a href="tel:020000000">전화하기 <span>02-000-0000</span></a></li>
+      <li><a href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡으로 묻기</a></li>
+      <li><a href="https://map.naver.com/" target="_blank" rel="noopener">네이버 길찾기</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><b>고요한뜰교회</b> 담쟁이길 8 · 02-000-0000 · 담임목사 백은우</p>
+  <p>포트폴리오용 가상 교회입니다. 교회 이름, 인물, 주소, 연락처는 실제가 아니며 사진과 영상은 AI로 만들었습니다. 성경 본문은 개역한글판입니다.</p>
+</footer>
+
+<a class="call-bar" id="callBar" href="tel:020000000">전화하기</a>
+<script src="assets/js/main.js" defer onerror="document.documentElement.classList.remove('js', 'motion')"></script>
+</body>
+</html>

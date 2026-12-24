@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>한낮교회 | 빛 가운데 함께 걷는 교회</title>
+<meta name="description" content="주일예배 오전 9시와 11시. 담임목사 인사, 예배 안내, 설교, 교회학교, 소그룹, 섬김과 선교, 새가족 안내를 보실 수 있습니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="한낮교회 | 빛 가운데 함께 걷는 교회">
+<meta property="og:description" content="빛 가운데 함께 걷는 교회. 주일예배 오전 9시, 11시.">
+<meta property="og:image" content="assets/img/hero-poster.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  document.documentElement.classList.add('js');
+  if (matchMedia('(prefers-reduced-motion: no-preference)').matches) document.documentElement.classList.add('motion');
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top" id="top">
+  <a class="logo" href="#hero" aria-label="한낮교회 처음으로"><i></i>한낮교회</a>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a href="#about">교회 소개</a>
+    <a href="#worship">예배</a>
+    <a href="#word">말씀</a>
+    <a href="#school">교회학교</a>
+    <a href="#serve">섬김</a>
+    <a href="#new">새가족</a>
+    <a href="#come">오시는 길</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <video id="heroVideo" muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/video/hero.mp4" type="video/mp4"></video>
+    <div class="hero-in">
+      <h1 id="heroTitle">빛 가운데 <br>함께 걷는 교회</h1>
+      <p>말씀으로 예배하고, 사랑으로 섬깁니다</p>
+    </div>
+    <p class="until"><span>주일예배</span><b>오전 9시, 11시</b></p>
+    <button class="film-toggle" id="filmToggle" type="button" hidden>영상 멈춤</button>
+  </section>
+
+  <section class="verse" aria-label="교회 이름에 담긴 말씀">
+    <blockquote data-rise>저가 빛 가운데 계신 것 같이 <br>우리도 <em>빛 가운데 행하면</em> <br>우리가 서로 사귐이 있고</blockquote>
+    <p data-rise>요한일서 1장 7절 <small>개역한글</small></p>
+  </section>
+
+  <section class="pastor" id="about" aria-labelledby="pastorTitle">
+    <figure data-rise><img src="assets/img/pastor.jpg" width="895" height="1120" alt="교회 앞에 성경을 들고 선 담임목사" loading="lazy"></figure>
+    <div>
+      <h2 id="pastorTitle" data-rise>한낮교회에 오신 <br>여러분을 환영합니다</h2>
+      <p data-rise>하나님은 빛이시며 어둠이 조금도 없으십니다. 한낮교회는 그 빛 앞에 정직하게 서서 예배하고, 그 빛을 도시 한가운데 비추기 위해 1998년에 세워졌습니다.</p>
+      <p data-rise>기쁜 날에도 지친 날에도 이곳에 오셔서 말씀을 들으시기 바랍니다. 예수 그리스도 안에 있는 용서와 소망을 함께 누리고 싶습니다.</p>
+      <p class="sign" data-rise>담임목사 임재훈</p>
+    </div>
+  </section>
+
+  <section class="aim" aria-labelledby="aimTitle">
+    <figure><img src="assets/img/street.jpg" width="1248" height="832" alt="도심 건물 사이에 있는 흰 예배당" loading="lazy"></figure>
+    <div>
+      <h2 id="aimTitle" data-rise>교회가 힘쓰는 <br>다섯 가지</h2>
+      <ol class="days">
+        <li data-rise><b>1</b>예배, 하나님께 영광을 돌립니다</li>
+        <li data-rise><b>2</b>전도, 예수 그리스도를 전합니다</li>
+        <li data-rise><b>3</b>교육, 말씀으로 제자를 세웁니다</li>
+        <li data-rise><b>4</b>교제, 서로의 짐을 나누어 집니다</li>
+        <li data-rise><b>5</b>봉사, 이웃을 내 몸같이 섬깁니다</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="times" id="worship" aria-labelledby="timesTitle">
+    <div class="times-head">
+      <h2 id="timesTitle" data-rise>예배 안내</h2>
+      <div class="tabs js-only" id="tabs" role="group" aria-label="예배 종류 고르기"></div>
+    </div>
+    <div class="panels" id="panels">
+      <div data-name="주일"><h3>주일</h3><dl><div><dt>주일예배 1부</dt><dd>오전 9시</dd><dd>본당</dd></div><div><dt>주일예배 2부</dt><dd>오전 11시</dd><dd>본당</dd></div><div><dt>청년예배</dt><dd>오후 2시</dd><dd>본당</dd></div></dl></div>
+      <div data-name="주중"><h3>주중</h3><dl><div><dt>수요예배</dt><dd>수요일 저녁 7시 30분</dd><dd>본당</dd></div><div><dt>금요기도회</dt><dd>금요일 저녁 8시 30분</dd><dd>본당</dd></div><div><dt>새벽기도회</dt><dd>월-금 오전 6시</dd><dd>소예배실</dd></div></dl></div>
+      <div data-name="교회학교"><h3>교회학교</h3><dl><div><dt>유치부</dt><dd>주일 오전 11시</dd><dd>2층 유치부실</dd></div><div><dt>초등부</dt><dd>주일 오전 11시</dd><dd>2층 초등부실</dd></div><div><dt>중고등부</dt><dd>주일 오전 9시</dd><dd>3층 소예배실</dd></div></dl></div>
+    </div>
+  </section>
+
+  <section class="word" id="word" aria-labelledby="wordTitle">
+    <div class="word-text">
+      <h2 id="wordTitle" data-rise>예배마다 <br>말씀을 전합니다</h2>
+      <p data-rise>성경은 하나님이 우리에게 주신 말씀입니다. 본문이 말하는 것을 분명하게 전하고, 그 말씀 앞에 함께 섭니다.</p>
+      <a class="link" href="https://www.youtube.com/" target="_blank" rel="noopener" data-rise>유튜브 채널</a>
+    </div>
+    <ol class="sermons">
+      <li data-rise><b>주일예배</b>성경 한 권을 처음부터 끝까지 차례로 설교합니다</li>
+      <li data-rise><b>수요예배</b>구약과 신약을 한 장씩 공부합니다</li>
+      <li data-rise><b>금요기도회</b>짧은 말씀을 듣고 함께 기도합니다</li>
+      <li data-rise><b>새벽기도회</b>시편과 잠언을 묵상합니다</li>
+    </ol>
+    <figure data-rise><img src="assets/img/sunday.jpg" width="1248" height="832" alt="십자가 앞 설교자를 향해 앉은 교인들" loading="lazy"></figure>
+  </section>
+
+  <section class="sunday" aria-labelledby="sacTitle">
+    <figure><img src="assets/img/communion.jpg" width="1152" height="864" alt="십자가 앞 성찬상에서 떡을 떼는 목사" loading="lazy"></figure>
+    <div class="sunday-in">
+      <h2 id="sacTitle" data-rise>세례와 성찬</h2>
+      <dl>
+        <div data-rise><dt>성찬식</dt><dd>매월 첫째 주일 1부, 2부 예배</dd></div>
+        <div data-rise><dt>세례식</dt><dd>부활절과 성탄절</dd></div>
+        <div data-rise><dt>세례 교육</dt><dd>세례식 전 3주, 주일 오후 1시</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="school" id="school" aria-labelledby="schoolTitle">
+    <div>
+      <h2 id="schoolTitle" data-rise>다음 세대가 <br>말씀 안에서 자랍니다</h2>
+      <p data-rise>교회학교는 예배와 분반 공부로 모입니다. 여름과 겨울에는 성경학교와 수련회를 엽니다. 영아를 둔 부모님은 본당 옆 아기방에서 예배드리실 수 있습니다.</p>
+    </div>
+    <figure data-rise><img src="assets/img/kids.jpg" width="1152" height="864" alt="선생님과 함께 찬양하는 초등부 어린이들" loading="lazy"></figure>
+    <figure class="g2" data-rise><img src="assets/img/group.jpg" width="1152" height="864" alt="거실에 모여 성경을 읽는 소그룹 식구들" loading="lazy"></figure>
+    <div class="g3">
+      <h2 data-rise>소그룹에서 <br>삶을 나눕니다</h2>
+      <p data-rise>여덟 명에서 열 명이 한 주에 한 번 가정이나 교회에서 모입니다. 주일 말씀을 다시 읽고, 한 주의 삶을 나누고, 서로를 위해 기도합니다.</p>
+      <p data-rise>새가족반, 성경대학, 제자훈련으로 이어지는 양육 과정은 봄과 가을에 시작합니다.</p>
+    </div>
+  </section>
+
+  <section class="bring" id="serve" aria-labelledby="serveTitle">
+    <figure data-rise><img src="assets/img/service.jpg" width="1152" height="864" alt="공원에서 어르신들께 도시락을 전하는 교인들" loading="lazy"></figure>
+    <div>
+      <h2 id="serveTitle" data-rise>섬김과 선교</h2>
+      <ul>
+        <li data-rise>매주 토요일, 어르신 도시락 나눔</li>
+        <li data-rise>홀로 사는 이웃 돌봄과 병원 심방</li>
+        <li data-rise>도시의 작은 교회 여섯 곳 후원</li>
+        <li data-rise>해외 선교사 다섯 가정 파송과 후원</li>
+        <li data-rise>여름과 겨울 단기선교</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="creed" aria-labelledby="creedTitle">
+    <h2 id="creedTitle" data-rise>우리가 믿는 것</h2>
+    <div>
+      <p data-rise>성경은 하나님의 말씀이며 우리 믿음과 삶의 기준입니다.</p>
+      <p data-rise>예수 그리스도는 십자가와 부활로 우리를 구원하신 하나님의 아들이십니다.</p>
+      <p data-rise>성령은 우리를 거듭나게 하시고 교회를 하나 되게 하십니다.</p>
+      <p class="belong" data-rise>예배 때마다 사도신경으로 고백합니다. 소속 교단: 교단 이름이 들어갈 자리</p>
+    </div>
+  </section>
+
+  <section class="ask" id="new" aria-labelledby="newTitle">
+    <figure data-rise><img src="assets/img/welcome.jpg" width="895" height="1120" alt="유리문을 열고 새로 온 부부를 맞이하는 교우" loading="lazy"></figure>
+    <div>
+      <h2 id="newTitle" data-rise>처음 오시는 분께</h2>
+      <details open><summary>어디로 가면 되나요?</summary><p>1층 안내석에 처음 오셨다고 말씀해 주세요. 주보를 드리고 자리까지 안내해 드립니다.</p></details>
+      <details><summary>교회 등록은 어떻게 하나요?</summary><p>예배 뒤 새가족실에서 하실 수 있습니다. 4주 새가족반을 마치면 소그룹을 소개해 드립니다.</p></details>
+      <details><summary>아이와 함께 갈 수 있나요?</summary><p>유치부와 초등부 선생님이 부서까지 데려다줍니다. 영아는 아기방에서 부모님과 함께 예배드립니다.</p></details>
+      <details><summary>다른 교회에서 옮겨 오는데 필요한 것이 있나요?</summary><p>전에 다니시던 교회의 이명증서가 있으면 가져와 주세요. 없어도 등록하실 수 있습니다.</p></details>
+    </div>
+  </section>
+
+  <section class="come" id="come" aria-labelledby="comeTitle">
+    <h2 id="comeTitle">오시는 길</h2>
+    <p><b>중앙대로 77</b>시청역 5번 출구에서 걸어서 4분입니다. 주일에는 옆 건물 지하 주차장을 무료로 쓰실 수 있습니다.</p>
+    <ul>
+      <li><a href="https://map.naver.com/" target="_blank" rel="noopener">네이버 길찾기</a></li>
+      <li><a href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡 문의</a></li>
+      <li><a href="tel:020000000">02-000-0000</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><b>한낮교회</b> 중앙대로 77 · 02-000-0000 · 담임목사 임재훈</p>
+  <p>포트폴리오용 가상 교회입니다. 교회 이름, 인물, 주소, 연락처는 실제가 아니며 사진과 영상은 AI로 만들었습니다. 성경 본문은 개역한글판입니다.</p>
+</footer>
+
+<a class="call-bar" id="callBar" href="tel:020000000">전화하기</a>
+<script src="assets/js/main.js" defer onerror="document.documentElement.classList.remove('js', 'motion')"></script>
+</body>
+</html>
