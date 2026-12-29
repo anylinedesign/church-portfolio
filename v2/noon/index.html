@@ -19,7 +19,7 @@
   if (matchMedia('(prefers-reduced-motion: no-preference)').matches) document.documentElement.classList.add('motion');
 </script>
 </head>
-<body>
+<body class="plain tc">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="top"><div class="in">
 <a class="logo" href="#main"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M13 17h22"/></svg>한낮교회</a>
@@ -28,76 +28,40 @@
 <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><i></i></button>
 </div></header>
 <main id="main">
-<section class="hero" aria-label="한낮교회">
-<video muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/video/hero.mp4" type="video/mp4"></video>
+<section class="hero hD" aria-label="한낮교회">
+<div class="vid"><video muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/video/hero.mp4" type="video/mp4"></video><button class="film" type="button">영상 멈춤</button></div>
 <div class="in">
-<span class="badge" style="--i:0">주일예배 오전 9시, 11시</span>
-<h1 style="--i:1">한낮교회</h1>
-<p class="lead" style="--i:2">저가 빛 가운데 계신 것 같이 우리도 빛 가운데 행하면 우리가 서로 사귐이 있고</p>
+<div><span class="badge" style="--i:0">주일예배 오전 9시, 11시</span>
+<h1 style="--i:1">한낮교회</h1></div>
+<div><p class="lead" style="--i:2">저가 빛 가운데 계신 것 같이 우리도 빛 가운데 행하면 우리가 서로 사귐이 있고</p>
 <p class="ref" style="--i:2">요한일서 1장 7절</p>
 <p class="note" style="--i:3">도시 한가운데서 말씀으로 예배하고 사랑으로 섬기는 교회입니다. 빛 가운데 함께 걸어갑니다.</p>
-<p class="loc" style="--i:4">중앙대로 77, 시청역 5번 출구</p>
-<nav class="tags" style="--i:5" aria-label="바로 가기"><a href="#worship">예배안내</a><a href="#group">공동체</a><a href="sermon.html">설교 듣기</a><a href="bulletin.html">주보 보기</a><a href="#welcome">처음 오시는 분</a><a href="#come">오시는 길</a></nav>
 </div>
-<button class="film" type="button">영상 멈춤</button>
-</section>
-
-<section class="sec" id="about"><div class="in">
-<div class="two rise">
-<img class="face" src="assets/img/pastor.jpg" alt="한낮교회 담임목사 임재훈" loading="lazy">
-<div><span class="eye">ABOUT US</span><h2>빛 가운데 함께 걷는 교회</h2><p class="lead">하나님은 빛이시며 어둠이 조금도 없으십니다.</p><p class="txt">한낮교회는 그 빛 앞에 정직하게 서서 예배하고, 그 빛을 도시 한가운데 비추기 위해 1998년에 세워졌습니다. 기쁜 날에도 지친 날에도 이곳에 오셔서 말씀을 들으시기 바랍니다.</p><p class="sign">담임목사 <b>임재훈</b></p></div>
 </div>
-<div class="cv rise">
-<div class="cols">
-<div><h3>걸어온 길</h3><ul><li><b>1998</b>시청 앞 사무실에서 첫 예배</li><li><b>2007</b>중앙대로 예배당 입당</li><li><b>2013</b>어르신 도시락 나눔 시작</li><li><b>2022</b>청년예배 신설</li></ul></div>
-<div><h3>힘쓰는 일</h3><ul><li class="dot">하나님께 드리는 예배</li><li class="dot">말씀으로 세우는 제자</li><li class="dot">서로 짐을 지는 교제</li><li class="dot">이웃을 내 몸같이 섬기는 봉사</li></ul></div>
-</div>
-<div class="acc"><details><summary>우리가 믿는 것</summary><ul><li class="one">성경은 하나님의 말씀이며 우리 믿음과 삶의 기준입니다.</li><li class="one">예수 그리스도는 십자가와 부활로 우리를 구원하신 하나님의 아들이십니다.</li><li class="one">성령은 우리를 거듭나게 하시고 교회를 하나 되게 하십니다.</li><li class="one">주일마다 사도신경으로 함께 고백합니다. 소속 교단: 교단 이름이 들어갈 자리</li></ul></details><details><summary>교회학교 예배</summary><ul><li><b>유치부</b><span>주일 오전 11시, 2층 유치부실</span></li><li><b>초등부</b><span>주일 오전 11시, 2층 초등부실</span></li><li><b>중고등부</b><span>주일 오전 9시, 3층 소예배실</span></li><li><b>아기방</b><span>본당 옆에서 부모님과 함께 예배드립니다</span></li></ul></details><details><summary>세례와 성찬</summary><ul><li><b>성찬식</b><span>매월 첫째 주일 1부, 2부 예배</span></li><li><b>세례식</b><span>부활절과 성탄절</span></li><li><b>세례 교육</b><span>세례식 전 3주, 주일 오후 1시</span></li></ul></details><details><summary>자주 묻는 질문</summary><ul><li><b>교회 등록은 어떻게 하나요?</b><span>예배 뒤 새가족실에서 하실 수 있습니다. 4주 새가족반을 마치면 소그룹을 소개해 드립니다.</span></li><li><b>다른 교회에서 옮겨 오는데요?</b><span>이명증서가 있으면 가져와 주세요. 없어도 등록하실 수 있습니다.</span></li></ul></details></div>
-</div>
-</div></section>
+<dl class="strip"><div><dt>예배</dt><dd>주일예배 오전 9시, 11시</dd></div><div><dt>오시는 곳</dt><dd>중앙대로 77, 시청역 5번 출구</dd></div><div><dt>전화</dt><dd><a href="tel:020000000">02-000-0000</a></dd></div></dl></section>
 
-<section class="sec" id="worship" style="padding-top:0"><div class="in">
-<div class="mid rise"><span class="eye">WORSHIP</span><h2>도시의 한 주를 예배로 엽니다</h2></div>
-<div class="g3 ws rise"><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M13 17h22"/></svg><div><h3>주일예배 1부</h3><p class="t">일요일 오전 9시</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM33 22a5 5 0 1 0 0-10M6 39c0-7 4.5-12 11-12s11 5 11 12M32 27c6 0 10 4.500 10 11"/></svg><div><h3>주일예배 2부</h3><p class="t">일요일 오전 11시</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 36V11l22-4v25M17 36a5 5 0 1 1-10 0 5 5 0 0 1 10 0zM39 32a5 5 0 1 1-10 0 5 5 0 0 1 10 0z"/></svg><div><h3>청년예배</h3><p class="t">일요일 오후 2시</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 13c-5-4-11-5-18-4v28c7-1 13 0 18 4 5-4 11-5 18-4V9c-7-1-13 0-18 4zM24 13v28"/></svg><div><h3>수요예배</h3><p class="t">수요일 저녁 7시 30분</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5c2 8 12 13 12 24a12 12 0 0 1-24 0c0-5 3-8 5-11 1 4 3 5 4 5 2-5 0-11 3-18z"/></svg><div><h3>금요기도회</h3><p class="t">금요일 저녁 8시 30분</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 32a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM24 5v5M24 38v5M5 24h5M38 24h5M11 11l3 3M34 34l3 3M37 11l-3 3M14 34l-3 3"/></svg><div><h3>새벽기도회</h3><p class="t">월-금 오전 6시</p><small>소예배실</small></div></div></div>
-</div></section>
+<section class="sec alt aC" id="about"><div class=in><div class="two rise"><img class="face" src="assets/img/pastor.jpg" alt="한낮교회 담임목사 임재훈" loading="lazy"><div><span class="eye">ABOUT US</span><h2>빛 가운데 함께 걷는 교회</h2><p class="lead">하나님은 빛이시며 어둠이 조금도 없으십니다.</p><p class="txt">한낮교회는 그 빛 앞에 정직하게 서서 예배하고, 그 빛을 도시 한가운데 비추기 위해 1998년에 세워졌습니다. 기쁜 날에도 지친 날에도 이곳에 오셔서 말씀을 들으시기 바랍니다.</p><p class="sign">담임목사 <b>임재훈</b></p></div><div class="cols"><div><h3>걸어온 길</h3><ul><li><b>1998</b>시청 앞 사무실에서 첫 예배</li><li><b>2007</b>중앙대로 예배당 입당</li><li><b>2013</b>어르신 도시락 나눔 시작</li><li><b>2022</b>청년예배 신설</li></ul></div><div><h3>힘쓰는 일</h3><ul><li class=dot>하나님께 드리는 예배</li><li class=dot>말씀으로 세우는 제자</li><li class=dot>서로 짐을 지는 교제</li><li class=dot>이웃을 내 몸같이 섬기는 봉사</li></ul></div></div></div>
+<div class="cv rise"><div class="acc"><details><summary>우리가 믿는 것</summary><ul><li class="one">성경은 하나님의 말씀이며 우리 믿음과 삶의 기준입니다.</li><li class="one">예수 그리스도는 십자가와 부활로 우리를 구원하신 하나님의 아들이십니다.</li><li class="one">성령은 우리를 거듭나게 하시고 교회를 하나 되게 하십니다.</li><li class="one">주일마다 사도신경으로 함께 고백합니다. 소속 교단: 교단 이름이 들어갈 자리</li></ul></details><details><summary>교회학교 예배</summary><ul><li><b>유치부</b><span>주일 오전 11시, 2층 유치부실</span></li><li><b>초등부</b><span>주일 오전 11시, 2층 초등부실</span></li><li><b>중고등부</b><span>주일 오전 9시, 3층 소예배실</span></li><li><b>아기방</b><span>본당 옆에서 부모님과 함께 예배드립니다</span></li></ul></details><details><summary>세례와 성찬</summary><ul><li><b>성찬식</b><span>매월 첫째 주일 1부, 2부 예배</span></li><li><b>세례식</b><span>부활절과 성탄절</span></li><li><b>세례 교육</b><span>세례식 전 3주, 주일 오후 1시</span></li></ul></details><details><summary>자주 묻는 질문</summary><ul><li><b>교회 등록은 어떻게 하나요?</b><span>예배 뒤 새가족실에서 하실 수 있습니다. 4주 새가족반을 마치면 소그룹을 소개해 드립니다.</span></li><li><b>다른 교회에서 옮겨 오는데요?</b><span>이명증서가 있으면 가져와 주세요. 없어도 등록하실 수 있습니다.</span></li></ul></details></div></div></div></section>
 
-<section class="sec alt" id="group"><div class="in">
-<div class="mid rise"><span class="eye">COMMUNITY</span><h2>말씀 안에서 자라고 섬깁니다</h2></div>
-<div class="g3 c n3 rise"><div><div class="pic sq"><img src="assets/img/kids.jpg" alt="교회학교" loading="lazy"></div><h3>교회학교</h3><p>예배와 분반 공부로 모이고, 여름과 겨울에 성경학교를 엽니다.</p></div><div><div class="pic sq"><img src="assets/img/group.jpg" alt="소그룹" loading="lazy"></div><h3>소그룹</h3><p>여덟 명에서 열 명이 한 주에 한 번 모여 삶을 나눕니다.</p></div><div><div class="pic sq"><img src="assets/img/service.jpg" alt="토요 도시락 나눔" loading="lazy"></div><h3>토요 도시락 나눔</h3><p>매주 토요일 홀로 계신 어르신께 도시락을 전합니다.</p></div></div>
-</div></section>
+<section class="sec wA" id="worship"><div class=in><div class="mid rise"><span class="eye">WORSHIP</span><h2>도시의 한 주를 예배로 엽니다</h2></div><div class="g3 ws rise"><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M13 17h22"/></svg><div><h3>주일예배 1부</h3><p class="t">일요일 오전 9시</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM33 22a5 5 0 1 0 0-10M6 39c0-7 4.5-12 11-12s11 5 11 12M32 27c6 0 10 4.500 10 11"/></svg><div><h3>주일예배 2부</h3><p class="t">일요일 오전 11시</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 36V11l22-4v25M17 36a5 5 0 1 1-10 0 5 5 0 0 1 10 0zM39 32a5 5 0 1 1-10 0 5 5 0 0 1 10 0z"/></svg><div><h3>청년예배</h3><p class="t">일요일 오후 2시</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 13c-5-4-11-5-18-4v28c7-1 13 0 18 4 5-4 11-5 18-4V9c-7-1-13 0-18 4zM24 13v28"/></svg><div><h3>수요예배</h3><p class="t">수요일 저녁 7시 30분</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5c2 8 12 13 12 24a12 12 0 0 1-24 0c0-5 3-8 5-11 1 4 3 5 4 5 2-5 0-11 3-18z"/></svg><div><h3>금요기도회</h3><p class="t">금요일 저녁 8시 30분</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 32a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM24 5v5M24 38v5M5 24h5M38 24h5M11 11l3 3M34 34l3 3M37 11l-3 3M14 34l-3 3"/></svg><div><h3>새벽기도회</h3><p class="t">월-금 오전 6시</p><small>소예배실</small></div></div></div></div></section>
 
-<section class="sec" id="word"><div class="in">
-<div class="mid rise"><span class="eye">SERMON &amp; NEWS</span><h2>말씀과 소식을 전합니다</h2></div>
-<div class="g3 c sermons rise"><a href="sermon-1.html"><div class="pic wide"><img src="assets/img/sermon-1.jpg" alt="" loading="lazy"></div><h3>빛 가운데 행하면</h3><p>요한일서 1:5-10 · 임재훈 목사</p><span class="more">설교 보기</span></a><a href="sermon-3.html"><div class="pic wide"><img src="assets/img/sermon-3.jpg" alt="" loading="lazy"></div><h3>흑암에 비친 큰 빛</h3><p>이사야 9:1-7 · 임재훈 목사</p><span class="more">설교 보기</span></a><a href="sermon-6.html"><div class="pic wide"><img src="assets/img/sermon-6.jpg" alt="" loading="lazy"></div><h3>일터의 그리스도인</h3><p>골로새서 3:22-4:1 · 임재훈 목사</p><span class="more">설교 보기</span></a></div>
-<div class="news rise">
-<div class="box"><div><h3>이번 주 주보</h3><a class="more" href="bulletin.html">전체 보기</a></div>
-<a class="ju" href="bulletin-1.html"><img src="assets/img/bulletin-1a.jpg" alt="" loading="lazy"><span><b>2026년 12월 27일</b><span>제29권 52호<br>요한일서 1:5-10</span></span></a></div>
-<div class="box"><div><h3>공지사항</h3><a class="more" href="notice.html">전체 보기</a></div>
-<ul><li><a href="notice-1.html"><b>송구영신예배와 새해 첫 주일 안내</b><span>12.27</span></a></li><li><a href="notice-3.html"><b>이번 주 예배와 모임 안내</b><span>12.27</span></a></li><li><a href="notice-4.html"><b>토요 도시락 나눔 봉사자를 모십니다</b><span>12.26</span></a></li><li><a href="notice-5.html"><b>성탄절 예배에 함께해 주세요</b><span>12.23</span></a></li></ul></div>
-</div>
-</div></section>
+<section class="sec alt cC" id="group"><div class=in><div class="mid rise"><span class="eye">COMMUNITY</span><h2>말씀 안에서 자라고 섬깁니다</h2></div><div class="g3 c n3 rise"><div><div class="pic sq"><img src="assets/img/kids.jpg" alt="교회학교" loading="lazy"></div><div class="tx"><h3>교회학교</h3><p>예배와 분반 공부로 모이고, 여름과 겨울에 성경학교를 엽니다.</p></div></div><div><div class="pic sq"><img src="assets/img/group.jpg" alt="소그룹" loading="lazy"></div><div class="tx"><h3>소그룹</h3><p>여덟 명에서 열 명이 한 주에 한 번 모여 삶을 나눕니다.</p></div></div><div><div class="pic sq"><img src="assets/img/service.jpg" alt="토요 도시락 나눔" loading="lazy"></div><div class="tx"><h3>토요 도시락 나눔</h3><p>매주 토요일 홀로 계신 어르신께 도시락을 전합니다.</p></div></div></div></div></section>
 
-<section class="sec alt" id="welcome"><div class="in">
-<div class="mid rise"><span class="eye">WELCOME</span><h2>처음 오시는 분을 환영합니다</h2></div>
-<ol class="steps rise"><li><span>1</span><h3>1층 안내석</h3><p>처음 오셨다고 말씀하시면 주보를 드립니다.</p></li><li><span>2</span><h3>예배</h3><p>자리까지 안내하고, 아이는 부서로 데려다줍니다.</p></li><li><span>3</span><h3>새가족실</h3><p>예배 뒤 담임목사와 인사를 나눕니다.</p></li><li><span>4</span><h3>새가족반</h3><p>4주 과정 뒤 가까운 소그룹을 소개합니다.</p></li></ol>
-</div></section>
+<section class="sec sB" id="welcome"><div class=in><div class="sb"><div class="pic"><img src="assets/img/welcome.jpg" alt="" loading="lazy"></div><div><div class="side-h"><span class="eye">WELCOME</span><h2>처음 오시는 분을 환영합니다</h2></div><ol class="steps rise"><li><span>1</span><h3>1층 안내석</h3><p>처음 오셨다고 말씀하시면 주보를 드립니다.</p></li><li><span>2</span><h3>예배</h3><p>자리까지 안내하고, 아이는 부서로 데려다줍니다.</p></li><li><span>3</span><h3>새가족실</h3><p>예배 뒤 담임목사와 인사를 나눕니다.</p></li><li><span>4</span><h3>새가족반</h3><p>4주 과정 뒤 가까운 소그룹을 소개합니다.</p></li></ol></div></div></div></section>
 
-<section class="dark"><div class="in rise">
-<span class="eye">THE WORD</span><h2>너희는 세상의 빛이라 산 위에 있는 동네가 숨기우지 못할 것이요</h2><p class="ref">마태복음 5장 14절</p><p class="txt">예배에서 받은 빛을 들고 일터와 가정으로 돌아갑니다.</p>
-<a class="btn" href="sermon.html">설교 보러 가기</a>
-</div></section>
+<section class="sec alt nA" id="word"><div class=in><div class="mid rise"><span class="eye">SERMON &amp; NEWS</span><h2>말씀과 소식을 전합니다</h2></div><div class="g3 c sermons rise"><a href="sermon-1.html"><div class="pic wide"><img src="assets/img/sermon-1.jpg" alt="" loading="lazy"></div><div class="tx"><h3>빛 가운데 행하면</h3><p>요한일서 1:5-10 · 임재훈 목사</p><p class="sm">한 해를 빛 앞에 펼쳐 놓고 정직하게 돌아봅니다.</p><span class="more">설교 보기</span></div></a><a href="sermon-3.html"><div class="pic wide"><img src="assets/img/sermon-3.jpg" alt="" loading="lazy"></div><div class="tx"><h3>흑암에 비친 큰 빛</h3><p>이사야 9:1-7 · 임재훈 목사</p><p class="sm">가장 어두운 땅에 먼저 빛이 비쳤습니다.</p><span class="more">설교 보기</span></div></a><a href="sermon-6.html"><div class="pic wide"><img src="assets/img/sermon-6.jpg" alt="" loading="lazy"></div><div class="tx"><h3>일터의 그리스도인</h3><p>골로새서 3:22-4:1 · 임재훈 목사</p><p class="sm">무슨 일을 하든지 주께 하듯 합니다.</p><span class="more">설교 보기</span></div></a></div><div class="news rise"><div class="box jb"><div><h3>이번 주 주보</h3><a class="more" href="bulletin.html">전체 보기</a></div><a class="ju" href="bulletin-1.html"><img src="assets/img/bulletin-1a.jpg" alt="" loading="lazy"><span><b>2026년 12월 27일</b><span>제29권 52호<br>요한일서 1:5-10</span></span></a></div><div class="box"><div><h3>공지사항</h3><a class="more" href="notice.html">전체 보기</a></div><ul><li><a href="notice-1.html"><b>송구영신예배와 새해 첫 주일 안내</b><span>12.27</span></a></li><li><a href="notice-3.html"><b>이번 주 예배와 모임 안내</b><span>12.27</span></a></li><li><a href="notice-4.html"><b>토요 도시락 나눔 봉사자를 모십니다</b><span>12.26</span></a></li><li><a href="notice-5.html"><b>성탄절 예배에 함께해 주세요</b><span>12.23</span></a></li></ul></div></div></div></section>
 
-<section class="sec" id="space"><div class="in">
-<div class="mid rise"><span class="eye">OUR CHURCH</span><h2>빌딩 사이 흰 예배당</h2></div>
-<ul class="gal n5 rise"><li><button type="button" aria-label="중앙대로 예배당 사진 크게 보기"><img src="assets/img/street.jpg" alt="중앙대로 예배당" loading="lazy"><span>중앙대로 예배당</span></button></li><li><button type="button" aria-label="주일예배 사진 크게 보기"><img src="assets/img/sunday.jpg" alt="주일예배" loading="lazy"><span>주일예배</span></button></li><li><button type="button" aria-label="성찬 사진 크게 보기"><img src="assets/img/communion.jpg" alt="성찬" loading="lazy"><span>성찬</span></button></li><li><button type="button" aria-label="본당 전경 사진 크게 보기"><img src="assets/img/hero-poster.jpg" alt="본당 전경" loading="lazy"><span>본당 전경</span></button></li><li><button type="button" aria-label="1층 입구 사진 크게 보기"><img src="assets/img/welcome.jpg" alt="1층 입구" loading="lazy"><span>1층 입구</span></button></li></ul>
-</div></section>
+<section class="sec gA" id="space"><div class=in><div class="mid rise"><span class="eye">OUR CHURCH</span><h2>빌딩 사이 흰 예배당</h2></div><ul class="gal n5 rise"><li><button type="button" aria-label="중앙대로 예배당 사진 크게 보기"><img src="assets/img/street.jpg" alt="중앙대로 예배당" loading="lazy"><span>중앙대로 예배당</span></button></li><li><button type="button" aria-label="주일예배 사진 크게 보기"><img src="assets/img/sunday.jpg" alt="주일예배" loading="lazy"><span>주일예배</span></button></li><li><button type="button" aria-label="성찬 사진 크게 보기"><img src="assets/img/communion.jpg" alt="성찬" loading="lazy"><span>성찬</span></button></li><li><button type="button" aria-label="본당 전경 사진 크게 보기"><img src="assets/img/hero-poster.jpg" alt="본당 전경" loading="lazy"><span>본당 전경</span></button></li><li><button type="button" aria-label="1층 입구 사진 크게 보기"><img src="assets/img/welcome.jpg" alt="1층 입구" loading="lazy"><span>1층 입구</span></button></li></ul></div></section>
+
+<section class="dark vA" id="verse"><div class="in rise"><div><span class="eye">THE WORD</span><h2>너희는 세상의 빛이라 산 위에 있는 동네가 숨기우지 못할 것이요</h2><p class="ref">마태복음 5장 14절</p></div><div><p class="txt">예배에서 받은 빛을 들고 일터와 가정으로 돌아갑니다.</p><a class="btn" href="sermon.html">설교 보러 가기</a></div></div></section>
+
 <dialog aria-label="사진 크게 보기"><img src="assets/img/favicon.svg" alt=""><div><button type="button" data-step="-1">이전</button><p></p><button type="button" data-step="1">다음</button><button type="button" data-close>닫기</button></div></dialog>
 
-<section class="cta" id="come"><div class="in rise">
-<h2>지친 날에도 편하게 오세요</h2><p class="txt">예배와 등록에 대해 궁금한 것은 언제든 물어보세요.</p>
-<div class="btns"><a class="btn on" href="tel:020000000">전화 02-000-0000</a><a class="btn" href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡 문의</a></div>
-<dl class="way"><div><dt>예배</dt><dd>주일예배 오전 9시, 11시</dd></div><div><dt>주소</dt><dd>중앙대로 77, 시청역 5번 출구</dd></div><div><dt>오시는 길</dt><dd>시청역 5번 출구에서 걸어서 4분입니다.</dd></div><div><dt>주차</dt><dd>주일에는 옆 건물 지하 주차장을 무료로 쓰실 수 있습니다.</dd></div></dl>
-<p style="margin-top:22px"><a class="more" href="https://map.naver.com/" target="_blank" rel="noopener">네이버 지도로 찾기</a></p>
+<section class="cta eA" id="come"><div class="in rise">
+<div><h2>지친 날에도 편하게 오세요</h2><p class="txt">예배와 등록에 대해 궁금한 것은 언제든 물어보세요.</p>
+<div class="btns"><a class="btn on" href="tel:020000000">전화 02-000-0000</a><a class="btn" href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡 문의</a></div></div>
+<div><dl class="way"><div><dt>예배</dt><dd>주일예배 오전 9시, 11시</dd></div><div><dt>주소</dt><dd>중앙대로 77, 시청역 5번 출구</dd></div><div><dt>오시는 길</dt><dd>시청역 5번 출구에서 걸어서 4분입니다.</dd></div><div><dt>주차</dt><dd>주일에는 옆 건물 지하 주차장을 무료로 쓰실 수 있습니다.</dd></div></dl>
+<p class="map"><a class="more" href="https://map.naver.com/" target="_blank" rel="noopener">네이버 지도로 찾기</a></p></div>
 </div></section>
 </main>
 <footer class="foot"><div class="in">

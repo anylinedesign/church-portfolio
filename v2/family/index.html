@@ -19,85 +19,49 @@
   if (matchMedia('(prefers-reduced-motion: no-preference)').matches) document.documentElement.classList.add('motion');
 </script>
 </head>
-<body>
+<body class="tc">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="top"><div class="in">
 <a class="logo" href="#main"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M13 17h22"/></svg>도담숲교회</a>
-<nav class="nav" id="nav" aria-label="주 메뉴"><a href="#about">교회소개</a><a href="#worship">예배안내</a><a href="#group">공동체</a><a href="sermon.html">설교</a><a href="bulletin.html">주보</a><a href="notice.html">공지사항</a><a href="#come">오시는 길</a></nav>
+<nav class="nav" id="nav" aria-label="주 메뉴"><a href="#about">교회소개</a><a href="#group">공동체</a><a href="#worship">예배안내</a><a href="sermon.html">설교</a><a href="bulletin.html">주보</a><a href="notice.html">공지사항</a><a href="#come">오시는 길</a></nav>
 <a class="pill" href="tel:020000000">전화하기</a>
 <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><i></i></button>
 </div></header>
 <main id="main">
-<section class="hero" aria-label="도담숲교회">
-<video muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/video/hero.mp4" type="video/mp4"></video>
+<section class="hero hA" aria-label="도담숲교회">
+<div class="vid"><video muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/video/hero.mp4" type="video/mp4"></video><button class="film" type="button">영상 멈춤</button></div>
 <div class="in">
-<span class="badge" style="--i:0">주일 예배 오전 9시, 11시</span>
-<h1 style="--i:1">도담숲교회</h1>
-<p class="lead" style="--i:2">저는 시냇가에 심은 나무가 시절을 좇아 과실을 맺으며 그 잎사귀가 마르지 아니함 같으니</p>
+<div><span class="badge" style="--i:0">주일 예배 오전 9시, 11시</span>
+<h1 style="--i:1">도담숲교회</h1></div>
+<div><p class="lead" style="--i:2">저는 시냇가에 심은 나무가 시절을 좇아 과실을 맺으며 그 잎사귀가 마르지 아니함 같으니</p>
 <p class="ref" style="--i:2">시편 1편 3절</p>
 <p class="note" style="--i:3">세 살부터 일흔다섯까지 같은 성경 본문을 펼칩니다. 온 가족이 한 말씀 앞에 앉아 함께 자라는 교회입니다.</p>
-<p class="loc" style="--i:4">잎새로 27, 잎새마을 3단지 건너편</p>
-<nav class="tags" style="--i:5" aria-label="바로 가기"><a href="#worship">예배안내</a><a href="#group">공동체</a><a href="sermon.html">설교 듣기</a><a href="bulletin.html">주보 보기</a><a href="#welcome">처음 오시는 분</a><a href="#come">오시는 길</a></nav>
+<p class="loc" style="--i:4">잎새로 27, 잎새마을 3단지 건너편</p><nav class="tags" style="--i:5" aria-label="바로 가기"><a href="#worship">예배안내</a><a href="#group">공동체</a><a href="sermon.html">설교 듣기</a><a href="bulletin.html">주보 보기</a><a href="#welcome">처음 오시는 분</a><a href="#come">오시는 길</a></nav></div>
 </div>
-<button class="film" type="button">영상 멈춤</button>
 </section>
 
-<section class="sec" id="about"><div class="in">
-<div class="two rise">
-<img class="face" src="assets/img/preach.jpg" alt="도담숲교회 담임목사 윤서준" loading="lazy">
-<div><span class="eye">ABOUT US</span><h2>말씀 곁에 심긴 나무처럼</h2><p class="lead">나무는 스스로 물가를 찾아가지 못합니다. 누군가 심어 주어야 합니다.</p><p class="txt">우리가 말씀 곁에 있는 것도 그런 은혜라고 믿습니다. 도담숲교회는 성경 한 권을 처음부터 끝까지 차례로 설교하며, 부모와 자녀가 같은 말씀으로 이야기하는 교회가 되기를 바랍니다.</p><p class="sign">담임목사 <b>윤서준</b></p></div>
-</div>
-<div class="cv rise">
-<div class="cols">
-<div><h3>걸어온 길</h3><ul><li><b>2012</b>새 동네 상가에서 첫 예배</li><li><b>2016</b>지금의 예배당을 짓고 입당</li><li><b>2019</b>교회학교를 다섯 부서로 나누다</li><li><b>2024</b>토요일 아침 기도회 시작</li></ul></div>
-<div><h3>힘쓰는 일</h3><ul><li class="dot">온 세대가 함께하는 예배</li><li class="dot">같은 본문으로 배우는 교회학교</li><li class="dot">집에서 이어지는 식탁 예배</li><li class="dot">마을 아이들을 위한 도서실</li></ul></div>
-</div>
-<div class="acc"><details><summary>우리가 믿는 것</summary><ul><li class="one">하나님은 세상을 지으셨고, 지으신 것을 지금도 사랑하십니다.</li><li class="one">예수 그리스도가 우리 죄를 위해 죽으시고 다시 살아나셨습니다.</li><li class="one">성령이 말씀으로 우리를 새롭게 하시고 교회로 살게 하십니다.</li><li class="one">주일마다 사도신경으로 함께 고백합니다. 소속 교단: 교단 이름이 들어갈 자리</li></ul></details><details><summary>예배 순서</summary><ul><li><b>부르심</b><span>시편 한 편을 다 같이 읽으며 시작합니다</span></li><li><b>찬양과 기도</b><span>찬송가와 새 노래를 함께 부릅니다</span></li><li><b>말씀 낭독과 설교</b><span>본문을 온 교회가 소리 내어 읽고 30분 동안 듣습니다</span></li><li><b>응답과 축도</b><span>아이들이 돌아와 온 가족이 함께 복을 받습니다</span></li></ul></details><details><summary>세례와 성찬</summary><ul><li><b>세례</b><span>부활주일과 성탄절에 베풉니다. 여섯 번 만나 믿음의 기초를 배웁니다</span></li><li><b>성찬</b><span>매달 첫째 주일 예배에서 나눕니다</span></li></ul></details><details><summary>아이와 함께 오시는 분께</summary><ul><li><b>교실</b><span>0-3살은 1층, 4-9살은 2층, 10-12살은 3층입니다</span></li><li><b>안전</b><span>선생님은 범죄 경력 조회와 안전 교육을 마쳤습니다</span></li><li><b>편의</b><span>1층에 수유실이 있고 예배실까지 엘리베이터로 올라갑니다</span></li></ul></details></div>
-</div>
-</div></section>
+<section class="sec alt aA" id="about"><div class=in><div class="two rise"><img class="face" src="assets/img/preach.jpg" alt="도담숲교회 담임목사 윤서준" loading="lazy"><div><span class="eye">ABOUT US</span><h2>말씀 곁에 심긴 나무처럼</h2><p class="lead">나무는 스스로 물가를 찾아가지 못합니다. 누군가 심어 주어야 합니다.</p><p class="txt">우리가 말씀 곁에 있는 것도 그런 은혜라고 믿습니다. 도담숲교회는 성경 한 권을 처음부터 끝까지 차례로 설교하며, 부모와 자녀가 같은 말씀으로 이야기하는 교회가 되기를 바랍니다.</p><p class="sign">담임목사 <b>윤서준</b></p></div></div>
+<div class="cv rise"><div class="cols"><div><h3>걸어온 길</h3><ul><li><b>2012</b>새 동네 상가에서 첫 예배</li><li><b>2016</b>지금의 예배당을 짓고 입당</li><li><b>2019</b>교회학교를 다섯 부서로 나누다</li><li><b>2024</b>토요일 아침 기도회 시작</li></ul></div><div><h3>힘쓰는 일</h3><ul><li class=dot>온 세대가 함께하는 예배</li><li class=dot>같은 본문으로 배우는 교회학교</li><li class=dot>집에서 이어지는 식탁 예배</li><li class=dot>마을 아이들을 위한 도서실</li></ul></div></div><div class="acc"><details><summary>우리가 믿는 것</summary><ul><li class="one">하나님은 세상을 지으셨고, 지으신 것을 지금도 사랑하십니다.</li><li class="one">예수 그리스도가 우리 죄를 위해 죽으시고 다시 살아나셨습니다.</li><li class="one">성령이 말씀으로 우리를 새롭게 하시고 교회로 살게 하십니다.</li><li class="one">주일마다 사도신경으로 함께 고백합니다. 소속 교단: 교단 이름이 들어갈 자리</li></ul></details><details><summary>예배 순서</summary><ul><li><b>부르심</b><span>시편 한 편을 다 같이 읽으며 시작합니다</span></li><li><b>찬양과 기도</b><span>찬송가와 새 노래를 함께 부릅니다</span></li><li><b>말씀 낭독과 설교</b><span>본문을 온 교회가 소리 내어 읽고 30분 동안 듣습니다</span></li><li><b>응답과 축도</b><span>아이들이 돌아와 온 가족이 함께 복을 받습니다</span></li></ul></details><details><summary>세례와 성찬</summary><ul><li><b>세례</b><span>부활주일과 성탄절에 베풉니다. 여섯 번 만나 믿음의 기초를 배웁니다</span></li><li><b>성찬</b><span>매달 첫째 주일 예배에서 나눕니다</span></li></ul></details><details><summary>아이와 함께 오시는 분께</summary><ul><li><b>교실</b><span>0-3살은 1층, 4-9살은 2층, 10-12살은 3층입니다</span></li><li><b>안전</b><span>선생님은 범죄 경력 조회와 안전 교육을 마쳤습니다</span></li><li><b>편의</b><span>1층에 수유실이 있고 예배실까지 엘리베이터로 올라갑니다</span></li></ul></details></div></div></div></section>
 
-<section class="sec" id="worship" style="padding-top:0"><div class="in">
-<div class="mid rise"><span class="eye">WORSHIP</span><h2>온 가족이 한 말씀 앞에 앉습니다</h2></div>
-<div class="g3 ws rise"><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M13 17h22"/></svg><div><h3>주일 1부 예배</h3><p class="t">일요일 오전 9시</p><small>3층 예배실</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM33 22a5 5 0 1 0 0-10M6 39c0-7 4.5-12 11-12s11 5 11 12M32 27c6 0 10 4.500 10 11"/></svg><div><h3>주일 2부 예배</h3><p class="t">일요일 오전 11시</p><small>온 세대가 함께</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 20a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM12 42c0-9 5-15 12-15s12 6 12 15M20 34h8"/></svg><div><h3>교회학교</h3><p class="t">일요일 오전 11시</p><small>1층부터 3층 교실</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 13c-5-4-11-5-18-4v28c7-1 13 0 18 4 5-4 11-5 18-4V9c-7-1-13 0-18 4zM24 13v28"/></svg><div><h3>수요 말씀 모임</h3><p class="t">수요일 저녁 7시 30분</p><small>2층 도서실</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 32a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM24 5v5M24 38v5M5 24h5M38 24h5M11 11l3 3M34 34l3 3M37 11l-3 3M14 34l-3 3"/></svg><div><h3>아침 기도</h3><p class="t">토요일 오전 6시 30분</p><small>3층 예배실</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 23 24 8l18 15M11 20v21h26V20M20 41V29h8v12"/></svg><div><h3>식탁 예배</h3><p class="t">매일 저녁 10분</p><small>각자의 집에서</small></div></div></div>
-</div></section>
+<section class="sec cC" id="group"><div class=in><div class="mid rise"><span class="eye">COMMUNITY</span><h2>나이마다 알맞게, 말씀은 하나로 배웁니다</h2></div><div class="g3 c n6 rise"><div><div class="pic sq"><img src="assets/img/c2.jpg" alt="영유아부" loading="lazy"></div><div class="tx"><h3>영유아부</h3><p>0세부터 6세까지. 찬양과 몸놀이로 성경 이야기를 만납니다.</p></div></div><div><div class="pic sq"><img src="assets/img/c3.jpg" alt="유년부" loading="lazy"></div><div class="tx"><h3>유년부</h3><p>7세부터 9세까지. 만들고 그리며 오늘 본문을 기억합니다.</p></div></div><div><div class="pic sq"><img src="assets/img/c5.jpg" alt="초등부" loading="lazy"></div><div class="tx"><h3>초등부</h3><p>10세부터 12세까지. 본문을 읽고 자기 말로 바꿔 씁니다.</p></div></div><div><div class="pic sq"><img src="assets/img/teens.jpg" alt="청소년부" loading="lazy"></div><div class="tx"><h3>청소년부</h3><p>중고등학생. 어른 예배를 함께 드리고 묻고 답합니다.</p></div></div><div><div class="pic sq"><img src="assets/img/study.jpg" alt="장년 말씀 모임" loading="lazy"></div><div class="tx"><h3>장년 말씀 모임</h3><p>주일 본문을 다시 읽고 이해되지 않은 것을 묻습니다.</p></div></div><div><div class="pic sq"><img src="assets/img/home.jpg" alt="가정 예배" loading="lazy"></div><div class="tx"><h3>가정 예배</h3><p>말씀 카드 한 장으로 저녁 식탁에서 10분을 보냅니다.</p></div></div></div></div></section>
 
-<section class="sec alt" id="group"><div class="in">
-<div class="mid rise"><span class="eye">COMMUNITY</span><h2>나이마다 알맞게, 말씀은 하나로 배웁니다</h2></div>
-<div class="g3 c n6 rise"><div><div class="pic sq"><img src="assets/img/c2.jpg" alt="영유아부" loading="lazy"></div><h3>영유아부</h3><p>0세부터 6세까지. 찬양과 몸놀이로 성경 이야기를 만납니다.</p></div><div><div class="pic sq"><img src="assets/img/c3.jpg" alt="유년부" loading="lazy"></div><h3>유년부</h3><p>7세부터 9세까지. 만들고 그리며 오늘 본문을 기억합니다.</p></div><div><div class="pic sq"><img src="assets/img/c5.jpg" alt="초등부" loading="lazy"></div><h3>초등부</h3><p>10세부터 12세까지. 본문을 읽고 자기 말로 바꿔 씁니다.</p></div><div><div class="pic sq"><img src="assets/img/teens.jpg" alt="청소년부" loading="lazy"></div><h3>청소년부</h3><p>중고등학생. 어른 예배를 함께 드리고 묻고 답합니다.</p></div><div><div class="pic sq"><img src="assets/img/study.jpg" alt="장년 말씀 모임" loading="lazy"></div><h3>장년 말씀 모임</h3><p>주일 본문을 다시 읽고 이해되지 않은 것을 묻습니다.</p></div><div><div class="pic sq"><img src="assets/img/home.jpg" alt="가정 예배" loading="lazy"></div><h3>가정 예배</h3><p>말씀 카드 한 장으로 저녁 식탁에서 10분을 보냅니다.</p></div></div>
-</div></section>
+<section class="sec alt wB" id="worship"><div class=in><div class="wb rise"><div class="pic"><img src="assets/img/open.jpg" alt="" loading="lazy"></div><div><div class="side-h"><span class="eye">WORSHIP</span><h2>온 가족이 한 말씀 앞에 앉습니다</h2></div><div class="ws"><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M13 17h22"/></svg><div><h3>주일 1부 예배</h3><p class="t">일요일 오전 9시</p><small>3층 예배실</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM33 22a5 5 0 1 0 0-10M6 39c0-7 4.5-12 11-12s11 5 11 12M32 27c6 0 10 4.500 10 11"/></svg><div><h3>주일 2부 예배</h3><p class="t">일요일 오전 11시</p><small>온 세대가 함께</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 20a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM12 42c0-9 5-15 12-15s12 6 12 15M20 34h8"/></svg><div><h3>교회학교</h3><p class="t">일요일 오전 11시</p><small>1층부터 3층 교실</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 13c-5-4-11-5-18-4v28c7-1 13 0 18 4 5-4 11-5 18-4V9c-7-1-13 0-18 4zM24 13v28"/></svg><div><h3>수요 말씀 모임</h3><p class="t">수요일 저녁 7시 30분</p><small>2층 도서실</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 32a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM24 5v5M24 38v5M5 24h5M38 24h5M11 11l3 3M34 34l3 3M37 11l-3 3M14 34l-3 3"/></svg><div><h3>아침 기도</h3><p class="t">토요일 오전 6시 30분</p><small>3층 예배실</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 23 24 8l18 15M11 20v21h26V20M20 41V29h8v12"/></svg><div><h3>식탁 예배</h3><p class="t">매일 저녁 10분</p><small>각자의 집에서</small></div></div></div></div></div></div></section>
 
-<section class="sec" id="word"><div class="in">
-<div class="mid rise"><span class="eye">SERMON &amp; NEWS</span><h2>말씀과 소식을 전합니다</h2></div>
-<div class="g3 c sermons rise"><a href="sermon-1.html"><div class="pic wide"><img src="assets/img/sermon-1.jpg" alt="" loading="lazy"></div><h3>시절을 좇아 열매를 맺으며</h3><p>시편 1편 · 윤서준 목사</p><span class="more">설교 보기</span></a><a href="sermon-4.html"><div class="pic wide"><img src="assets/img/sermon-4.jpg" alt="" loading="lazy"></div><h3>요셉이 잠에서 깨어</h3><p>마태복음 1:18-25 · 윤서준 목사</p><span class="more">설교 보기</span></a><a href="sermon-6.html"><div class="pic wide"><img src="assets/img/sermon-6.jpg" alt="" loading="lazy"></div><h3>여호와는 나의 목자시니</h3><p>시편 23편 · 윤서준 목사</p><span class="more">설교 보기</span></a></div>
-<div class="news rise">
-<div class="box"><div><h3>이번 주 주보</h3><a class="more" href="bulletin.html">전체 보기</a></div>
-<a class="ju" href="bulletin-1.html"><img src="assets/img/bulletin-1a.jpg" alt="" loading="lazy"><span><b>2026년 12월 27일</b><span>제15권 52호<br>시편 1편</span></span></a></div>
-<div class="box"><div><h3>공지사항</h3><a class="more" href="notice.html">전체 보기</a></div>
-<ul><li><a href="notice-1.html"><b>송구영신예배와 새해 첫 주일 안내</b><span>12.27</span></a></li><li><a href="notice-3.html"><b>이번 주 예배와 모임 안내</b><span>12.27</span></a></li><li><a href="notice-4.html"><b>교회학교 보조 교사를 찾습니다</b><span>12.26</span></a></li><li><a href="notice-5.html"><b>성탄절 예배에 함께해 주세요</b><span>12.23</span></a></li></ul></div>
-</div>
-</div></section>
+<section class="sec nA" id="word"><div class=in><div class="mid rise"><span class="eye">SERMON &amp; NEWS</span><h2>말씀과 소식을 전합니다</h2></div><div class="g3 c sermons rise"><a href="sermon-1.html"><div class="pic wide"><img src="assets/img/sermon-1.jpg" alt="" loading="lazy"></div><div class="tx"><h3>시절을 좇아 열매를 맺으며</h3><p>시편 1편 · 윤서준 목사</p><p class="sm">한 해를 돌아보며 우리가 뿌리내린 자리를 살핍니다.</p><span class="more">설교 보기</span></div></a><a href="sermon-4.html"><div class="pic wide"><img src="assets/img/sermon-4.jpg" alt="" loading="lazy"></div><div class="tx"><h3>요셉이 잠에서 깨어</h3><p>마태복음 1:18-25 · 윤서준 목사</p><p class="sm">이해할 수 없을 때에도 순종한 아버지를 봅니다.</p><span class="more">설교 보기</span></div></a><a href="sermon-6.html"><div class="pic wide"><img src="assets/img/sermon-6.jpg" alt="" loading="lazy"></div><div class="tx"><h3>여호와는 나의 목자시니</h3><p>시편 23편 · 윤서준 목사</p><p class="sm">부족함이 없다는 고백은 어디에서 나올까요.</p><span class="more">설교 보기</span></div></a></div><div class="news rise"><div class="box jb"><div><h3>이번 주 주보</h3><a class="more" href="bulletin.html">전체 보기</a></div><a class="ju" href="bulletin-1.html"><img src="assets/img/bulletin-1a.jpg" alt="" loading="lazy"><span><b>2026년 12월 27일</b><span>제15권 52호<br>시편 1편</span></span></a></div><div class="box"><div><h3>공지사항</h3><a class="more" href="notice.html">전체 보기</a></div><ul><li><a href="notice-1.html"><b>송구영신예배와 새해 첫 주일 안내</b><span>12.27</span></a></li><li><a href="notice-3.html"><b>이번 주 예배와 모임 안내</b><span>12.27</span></a></li><li><a href="notice-4.html"><b>교회학교 보조 교사를 찾습니다</b><span>12.26</span></a></li><li><a href="notice-5.html"><b>성탄절 예배에 함께해 주세요</b><span>12.23</span></a></li></ul></div></div></div></section>
 
-<section class="sec alt" id="welcome"><div class="in">
-<div class="mid rise"><span class="eye">WELCOME</span><h2>처음 오시는 분을 환영합니다</h2></div>
-<ol class="steps rise"><li><span>1</span><h3>주차와 입구</h3><p>건물 옆 주차장에 차를 대고 1층 안내석으로 오세요.</p></li><li><span>2</span><h3>아이 교실</h3><p>원하시면 선생님이 교실까지 함께 갑니다.</p></li><li><span>3</span><h3>예배</h3><p>가족이 함께 앉으셔도, 따로 예배드리셔도 됩니다.</p></li><li><span>4</span><h3>차 한 잔</h3><p>예배 뒤 1층에서 목사와 인사를 나눕니다.</p></li></ol>
-</div></section>
+<section class="sec alt sA" id="welcome"><div class=in><div class="mid rise"><span class="eye">WELCOME</span><h2>처음 오시는 분을 환영합니다</h2></div><ol class="steps rise"><li><span>1</span><h3>주차와 입구</h3><p>건물 옆 주차장에 차를 대고 1층 안내석으로 오세요.</p></li><li><span>2</span><h3>아이 교실</h3><p>원하시면 선생님이 교실까지 함께 갑니다.</p></li><li><span>3</span><h3>예배</h3><p>가족이 함께 앉으셔도, 따로 예배드리셔도 됩니다.</p></li><li><span>4</span><h3>차 한 잔</h3><p>예배 뒤 1층에서 목사와 인사를 나눕니다.</p></li></ol></div></section>
 
-<section class="dark"><div class="in rise">
-<span class="eye">THE WORD</span><h2>오직 여호와의 율법을 즐거워하여 그 율법을 주야로 묵상하는 자로다</h2><p class="ref">시편 1편 2절</p><p class="txt">주일에 들은 말씀을 집에서도 함께 나누어 보세요.</p>
-<a class="btn" href="sermon.html">설교 보러 가기</a>
-</div></section>
+<section class="dark vA" id="verse"><div class="in rise"><div><span class="eye">THE WORD</span><h2>오직 여호와의 율법을 즐거워하여 그 율법을 주야로 묵상하는 자로다</h2><p class="ref">시편 1편 2절</p></div><div><p class="txt">주일에 들은 말씀을 집에서도 함께 나누어 보세요.</p><a class="btn" href="sermon.html">설교 보러 가기</a></div></div></section>
 
-<section class="sec" id="space"><div class="in">
-<div class="mid rise"><span class="eye">OUR CHURCH</span><h2>나무가 보이는 예배당</h2></div>
-<ul class="gal n5 rise"><li><button type="button" aria-label="주일 예배 사진 크게 보기"><img src="assets/img/hero-poster.jpg" alt="주일 예배" loading="lazy"><span>주일 예배</span></button></li><li><button type="button" aria-label="교회 마당 사진 크게 보기"><img src="assets/img/yard.jpg" alt="교회 마당" loading="lazy"><span>교회 마당</span></button></li><li><button type="button" aria-label="세례식 사진 크게 보기"><img src="assets/img/baptism.jpg" alt="세례식" loading="lazy"><span>세례식</span></button></li><li><button type="button" aria-label="성찬 사진 크게 보기"><img src="assets/img/communion.jpg" alt="성찬" loading="lazy"><span>성찬</span></button></li><li><button type="button" aria-label="아이 교실 앞 사진 크게 보기"><img src="assets/img/handoff.jpg" alt="아이 교실 앞" loading="lazy"><span>아이 교실 앞</span></button></li></ul>
-</div></section>
+<section class="sec gA" id="space"><div class=in><div class="mid rise"><span class="eye">OUR CHURCH</span><h2>나무가 보이는 예배당</h2></div><ul class="gal n5 rise"><li><button type="button" aria-label="주일 예배 사진 크게 보기"><img src="assets/img/hero-poster.jpg" alt="주일 예배" loading="lazy"><span>주일 예배</span></button></li><li><button type="button" aria-label="교회 마당 사진 크게 보기"><img src="assets/img/yard.jpg" alt="교회 마당" loading="lazy"><span>교회 마당</span></button></li><li><button type="button" aria-label="세례식 사진 크게 보기"><img src="assets/img/baptism.jpg" alt="세례식" loading="lazy"><span>세례식</span></button></li><li><button type="button" aria-label="성찬 사진 크게 보기"><img src="assets/img/communion.jpg" alt="성찬" loading="lazy"><span>성찬</span></button></li><li><button type="button" aria-label="아이 교실 앞 사진 크게 보기"><img src="assets/img/handoff.jpg" alt="아이 교실 앞" loading="lazy"><span>아이 교실 앞</span></button></li></ul></div></section>
+
 <dialog aria-label="사진 크게 보기"><img src="assets/img/favicon.svg" alt=""><div><button type="button" data-step="-1">이전</button><p></p><button type="button" data-step="1">다음</button><button type="button" data-close>닫기</button></div></dialog>
 
-<section class="cta" id="come"><div class="in rise">
-<h2>이번 주일, 같이 예배드려요</h2><p class="txt">아이도 어르신도 편하게 오시도록 준비하고 있겠습니다.</p>
-<div class="btns"><a class="btn on" href="tel:020000000">전화 02-000-0000</a><a class="btn" href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡 문의</a></div>
-<dl class="way"><div><dt>예배</dt><dd>주일 예배 오전 9시, 11시</dd></div><div><dt>주소</dt><dd>잎새로 27, 잎새마을 3단지 건너편</dd></div><div><dt>오시는 길</dt><dd>잎새마을 3단지 정문 건너편, 버스 정류장에서 걸어서 4분입니다.</dd></div><div><dt>주차</dt><dd>건물 옆 40대. 문 앞 여섯 자리는 어르신과 아이가 탄 차가 먼저입니다.</dd></div></dl>
-<p style="margin-top:22px"><a class="more" href="https://map.naver.com/" target="_blank" rel="noopener">네이버 지도로 찾기</a></p>
+<section class="cta eB" id="come"><div class="in rise">
+<div><h2>이번 주일, 같이 예배드려요</h2><p class="txt">아이도 어르신도 편하게 오시도록 준비하고 있겠습니다.</p>
+<div class="btns"><a class="btn on" href="tel:020000000">전화 02-000-0000</a><a class="btn" href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡 문의</a></div></div>
+<div><dl class="way"><div><dt>예배</dt><dd>주일 예배 오전 9시, 11시</dd></div><div><dt>주소</dt><dd>잎새로 27, 잎새마을 3단지 건너편</dd></div><div><dt>오시는 길</dt><dd>잎새마을 3단지 정문 건너편, 버스 정류장에서 걸어서 4분입니다.</dd></div><div><dt>주차</dt><dd>건물 옆 40대. 문 앞 여섯 자리는 어르신과 아이가 탄 차가 먼저입니다.</dd></div></dl>
+<p class="map"><a class="more" href="https://map.naver.com/" target="_blank" rel="noopener">네이버 지도로 찾기</a></p></div>
 </div></section>
 </main>
 <footer class="foot"><div class="in">

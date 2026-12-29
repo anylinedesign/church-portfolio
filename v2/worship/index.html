@@ -19,7 +19,7 @@
   if (matchMedia('(prefers-reduced-motion: no-preference)').matches) document.documentElement.classList.add('motion');
 </script>
 </head>
-<body>
+<body class="tc">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="top"><div class="in">
 <a class="logo" href="#main"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M13 17h22"/></svg>첫소리교회</a>
@@ -28,76 +28,40 @@
 <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><i></i></button>
 </div></header>
 <main id="main">
-<section class="hero" aria-label="첫소리교회">
-<video muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/video/hero.mp4" type="video/mp4"></video>
+<section class="hero hA" aria-label="첫소리교회">
+<div class="vid"><video muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/video/hero.mp4" type="video/mp4"></video><button class="film" type="button">영상 멈춤</button></div>
 <div class="in">
-<span class="badge" style="--i:0">주일예배 오전 9시, 11시</span>
-<h1 style="--i:1">첫소리교회</h1>
-<p class="lead" style="--i:2">호흡이 있는 자마다 여호와를 찬양할찌어다</p>
+<div><span class="badge" style="--i:0">주일예배 오전 9시, 11시</span>
+<h1 style="--i:1">첫소리교회</h1></div>
+<div><p class="lead" style="--i:2">호흡이 있는 자마다 여호와를 찬양할찌어다</p>
 <p class="ref" style="--i:2">시편 150편 6절</p>
 <p class="note" style="--i:3">하루의 첫 소리를 하나님께 드립니다. 말씀을 바르게 전하고 온 회중이 한목소리로 찬송하는 교회입니다.</p>
-<p class="loc" style="--i:4">솔바람로 150, 도서관 정류장 앞</p>
-<nav class="tags" style="--i:5" aria-label="바로 가기"><a href="#worship">예배안내</a><a href="#group">공동체</a><a href="sermon.html">설교 듣기</a><a href="bulletin.html">주보 보기</a><a href="#welcome">처음 오시는 분</a><a href="#come">오시는 길</a></nav>
+<p class="loc" style="--i:4">솔바람로 150, 도서관 정류장 앞</p><nav class="tags" style="--i:5" aria-label="바로 가기"><a href="#worship">예배안내</a><a href="#group">공동체</a><a href="sermon.html">설교 듣기</a><a href="bulletin.html">주보 보기</a><a href="#welcome">처음 오시는 분</a><a href="#come">오시는 길</a></nav></div>
 </div>
-<button class="film" type="button">영상 멈춤</button>
 </section>
 
-<section class="sec" id="about"><div class="in">
-<div class="two rise">
-<img class="face" src="assets/img/pastor.jpg" alt="첫소리교회 담임목사 노경민" loading="lazy">
-<div><span class="eye">ABOUT US</span><h2>예배가 교회의 첫째 일입니다</h2><p class="lead">첫소리교회를 찾아 주신 여러분을 주님의 이름으로 환영합니다.</p><p class="txt">저희는 1974년부터 이 자리에서 예배드려 왔습니다. 세대가 바뀌어도 말씀을 바르게 전하고, 온 회중이 한목소리로 찬송하며, 세상으로 나가 섬기는 일을 이어 가려고 합니다.</p><p class="sign">담임목사 <b>노경민</b></p></div>
-</div>
-<div class="cv rise">
-<div class="cols">
-<div><h3>걸어온 길</h3><ul><li><b>1974</b>솔바람로에서 첫 예배</li><li><b>1989</b>지금의 본당 봉헌</li><li><b>2005</b>교육관 완공</li><li><b>2017</b>노경민 목사 부임</li></ul></div>
-<div><h3>힘쓰는 일</h3><ul><li class="dot">하나님을 높이는 예배</li><li class="dot">온 회중이 부르는 찬송</li><li class="dot">땅끝까지 전하는 복음</li><li class="dot">이웃을 위한 의료와 장학</li></ul></div>
-</div>
-<div class="acc"><details><summary>우리가 믿는 것</summary><ul><li class="one">온 세상을 지으시고 다스리시는 하나님 아버지를 믿습니다.</li><li class="one">십자가에서 죽으시고 부활하신 예수 그리스도를 믿습니다.</li><li class="one">우리를 거듭나게 하시고 거룩하게 하시는 성령을 믿습니다.</li><li class="one">주일마다 사도신경으로 함께 고백합니다. 소속 교단: 교단 이름이 들어갈 자리</li></ul></details><details><summary>주일예배 순서</summary><ul><li><b>예배로 부르심</b><span>성경 말씀으로 하나님이 우리를 부르십니다</span></li><li><b>찬송과 고백</b><span>찬송을 부르고 사도신경으로 고백합니다</span></li><li><b>기도와 말씀</b><span>교회와 나라를 위해 기도하고 설교를 듣습니다</span></li><li><b>봉헌과 축도</b><span>우리 자신을 드리고 복을 받아 세상으로 나아갑니다</span></li></ul></details><details><summary>선교와 섬김</summary><ul><li><b>해외 선교</b><span>캄보디아, 몽골, 태국의 선교사 여섯 가정과 함께합니다</span></li><li><b>국내 선교</b><span>농어촌 교회 열두 곳과 군부대 교회를 돕습니다</span></li><li><b>지역 섬김</b><span>반찬 나눔, 장학금, 의료 봉사를 이어 갑니다</span></li></ul></details><details><summary>세례와 성찬</summary><ul><li><b>성찬식</b><span>매월 첫째 주일 1부, 2부 예배</span></li><li><b>세례식</b><span>부활절과 추수감사절</span></li></ul></details></div>
-</div>
-</div></section>
+<section class="sec alt aB" id="about"><div class=in><div class="two rise"><img class="face" src="assets/img/pastor.jpg" alt="첫소리교회 담임목사 노경민" loading="lazy"><div><span class="eye">ABOUT US</span><h2>예배가 교회의 첫째 일입니다</h2><p class="lead">첫소리교회를 찾아 주신 여러분을 주님의 이름으로 환영합니다.</p><p class="txt">저희는 1974년부터 이 자리에서 예배드려 왔습니다. 세대가 바뀌어도 말씀을 바르게 전하고, 온 회중이 한목소리로 찬송하며, 세상으로 나가 섬기는 일을 이어 가려고 합니다.</p><p class="sign">담임목사 <b>노경민</b></p></div></div>
+<div class="cv rise"><div class="cols"><div><h3>걸어온 길</h3><ul><li><b>1974</b>솔바람로에서 첫 예배</li><li><b>1989</b>지금의 본당 봉헌</li><li><b>2005</b>교육관 완공</li><li><b>2017</b>노경민 목사 부임</li></ul></div><div><h3>힘쓰는 일</h3><ul><li class=dot>하나님을 높이는 예배</li><li class=dot>온 회중이 부르는 찬송</li><li class=dot>땅끝까지 전하는 복음</li><li class=dot>이웃을 위한 의료와 장학</li></ul></div></div><div class="acc"><details><summary>우리가 믿는 것</summary><ul><li class="one">온 세상을 지으시고 다스리시는 하나님 아버지를 믿습니다.</li><li class="one">십자가에서 죽으시고 부활하신 예수 그리스도를 믿습니다.</li><li class="one">우리를 거듭나게 하시고 거룩하게 하시는 성령을 믿습니다.</li><li class="one">주일마다 사도신경으로 함께 고백합니다. 소속 교단: 교단 이름이 들어갈 자리</li></ul></details><details><summary>주일예배 순서</summary><ul><li><b>예배로 부르심</b><span>성경 말씀으로 하나님이 우리를 부르십니다</span></li><li><b>찬송과 고백</b><span>찬송을 부르고 사도신경으로 고백합니다</span></li><li><b>기도와 말씀</b><span>교회와 나라를 위해 기도하고 설교를 듣습니다</span></li><li><b>봉헌과 축도</b><span>우리 자신을 드리고 복을 받아 세상으로 나아갑니다</span></li></ul></details><details><summary>선교와 섬김</summary><ul><li><b>해외 선교</b><span>캄보디아, 몽골, 태국의 선교사 여섯 가정과 함께합니다</span></li><li><b>국내 선교</b><span>농어촌 교회 열두 곳과 군부대 교회를 돕습니다</span></li><li><b>지역 섬김</b><span>반찬 나눔, 장학금, 의료 봉사를 이어 갑니다</span></li></ul></details><details><summary>세례와 성찬</summary><ul><li><b>성찬식</b><span>매월 첫째 주일 1부, 2부 예배</span></li><li><b>세례식</b><span>부활절과 추수감사절</span></li></ul></details></div></div></div></section>
 
-<section class="sec" id="worship" style="padding-top:0"><div class="in">
-<div class="mid rise"><span class="eye">WORSHIP</span><h2>온 회중이 한목소리로 찬송합니다</h2></div>
-<div class="g3 ws rise"><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M13 17h22"/></svg><div><h3>주일예배 1부</h3><p class="t">일요일 오전 9시</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 36V11l22-4v25M17 36a5 5 0 1 1-10 0 5 5 0 0 1 10 0zM39 32a5 5 0 1 1-10 0 5 5 0 0 1 10 0z"/></svg><div><h3>주일예배 2부</h3><p class="t">일요일 오전 11시</p><small>본당, 수어 통역</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM33 22a5 5 0 1 0 0-10M6 39c0-7 4.5-12 11-12s11 5 11 12M32 27c6 0 10 4.500 10 11"/></svg><div><h3>주일 저녁예배</h3><p class="t">일요일 저녁 7시</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M39 29A17 17 0 1 1 20 8a14 14 0 0 0 19 21z"/></svg><div><h3>수요예배</h3><p class="t">수요일 저녁 7시 30분</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5c2 8 12 13 12 24a12 12 0 0 1-24 0c0-5 3-8 5-11 1 4 3 5 4 5 2-5 0-11 3-18z"/></svg><div><h3>금요기도회</h3><p class="t">금요일 저녁 8시 30분</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 32a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM24 5v5M24 38v5M5 24h5M38 24h5M11 11l3 3M34 34l3 3M37 11l-3 3M14 34l-3 3"/></svg><div><h3>새벽기도회</h3><p class="t">월-토 오전 5시 30분</p><small>소예배실</small></div></div></div>
-</div></section>
+<section class="dark vB" id="verse"><img class="bgi" src="assets/img/choir.jpg" alt="" loading="lazy"><div class="in rise"><div><span class="eye">THE WORD</span><h2>새 노래로 여호와께 노래하라 온 땅이여 여호와께 노래할찌어다</h2><p class="ref">시편 96편 1절</p></div><div><p class="txt">기쁜 날에도 지친 날에도, 하나님 앞에 드릴 노래가 있습니다.</p><a class="btn" href="sermon.html">설교 보러 가기</a></div></div></section>
 
-<section class="sec alt" id="group"><div class="in">
-<div class="mid rise"><span class="eye">COMMUNITY</span><h2>함께 예배하고, 함께 배웁니다</h2></div>
-<div class="g3 c n3 rise"><div><div class="pic sq"><img src="assets/img/kids.jpg" alt="교회학교" loading="lazy"></div><h3>교회학교</h3><p>영아부부터 초등부까지 주일 오전 11시에 부서별로 모입니다.</p></div><div><div class="pic sq"><img src="assets/img/youth.jpg" alt="중고등부, 청년부" loading="lazy"></div><h3>중고등부, 청년부</h3><p>예배 뒤 둘러앉아 서로를 위해 기도합니다.</p></div><div><div class="pic sq"><img src="assets/img/choir.jpg" alt="찬양대" loading="lazy"></div><h3>찬양대</h3><p>1부와 2부 예배를 섬깁니다. 주일 예배 뒤에 연습합니다.</p></div></div>
-</div></section>
+<section class="sec nB" id="word"><div class=in><div class="mid rise"><span class="eye">SERMON &amp; NEWS</span><h2>말씀과 소식을 전합니다</h2></div><div class="g3 c sermons rise"><a href="sermon-1.html"><div class="pic wide"><img src="assets/img/sermon-1.jpg" alt="" loading="lazy"></div><div class="tx"><h3>모든 것으로 찬양하라</h3><p>시편 150편 · 노경민 목사</p><p class="sm">한 해의 마지막 주일을 찬양으로 닫습니다.</p><span class="more">설교 보기</span></div></a><a href="sermon-3.html"><div class="pic wide"><img src="assets/img/sermon-3.jpg" alt="" loading="lazy"></div><div class="tx"><h3>하늘의 노래를 들은 밤</h3><p>누가복음 2:8-20 · 노경민 목사</p><p class="sm">천사들의 노래가 들에서 울렸습니다.</p><span class="more">설교 보기</span></div></a><a href="sermon-6.html"><div class="pic wide"><img src="assets/img/sermon-6.jpg" alt="" loading="lazy"></div><div class="tx"><h3>신령과 진정으로</h3><p>요한복음 4:19-26 · 노경민 목사</p><p class="sm">아버지께서는 이렇게 예배하는 자를 찾으십니다.</p><span class="more">설교 보기</span></div></a></div><div class="news rise"><div class="box jb"><div><h3>이번 주 주보</h3><a class="more" href="bulletin.html">전체 보기</a></div><a class="ju" href="bulletin-1.html"><img src="assets/img/bulletin-1a.jpg" alt="" loading="lazy"><span><b>2026년 12월 27일</b><span>제53권 52호<br>시편 150편</span></span></a></div><div class="box"><div><h3>공지사항</h3><a class="more" href="notice.html">전체 보기</a></div><ul><li><a href="notice-1.html"><b>송구영신예배와 새해 첫 주일 안내</b><span>12.27</span></a></li><li><a href="notice-3.html"><b>이번 주 예배와 모임 안내</b><span>12.27</span></a></li><li><a href="notice-4.html"><b>찬양대와 관현악단 단원을 모십니다</b><span>12.26</span></a></li><li><a href="notice-5.html"><b>성탄절 예배에 함께해 주세요</b><span>12.23</span></a></li></ul></div></div></div></section>
 
-<section class="sec" id="word"><div class="in">
-<div class="mid rise"><span class="eye">SERMON &amp; NEWS</span><h2>말씀과 소식을 전합니다</h2></div>
-<div class="g3 c sermons rise"><a href="sermon-1.html"><div class="pic wide"><img src="assets/img/sermon-1.jpg" alt="" loading="lazy"></div><h3>모든 것으로 찬양하라</h3><p>시편 150편 · 노경민 목사</p><span class="more">설교 보기</span></a><a href="sermon-3.html"><div class="pic wide"><img src="assets/img/sermon-3.jpg" alt="" loading="lazy"></div><h3>하늘의 노래를 들은 밤</h3><p>누가복음 2:8-20 · 노경민 목사</p><span class="more">설교 보기</span></a><a href="sermon-6.html"><div class="pic wide"><img src="assets/img/sermon-6.jpg" alt="" loading="lazy"></div><h3>신령과 진정으로</h3><p>요한복음 4:19-26 · 노경민 목사</p><span class="more">설교 보기</span></a></div>
-<div class="news rise">
-<div class="box"><div><h3>이번 주 주보</h3><a class="more" href="bulletin.html">전체 보기</a></div>
-<a class="ju" href="bulletin-1.html"><img src="assets/img/bulletin-1a.jpg" alt="" loading="lazy"><span><b>2026년 12월 27일</b><span>제53권 52호<br>시편 150편</span></span></a></div>
-<div class="box"><div><h3>공지사항</h3><a class="more" href="notice.html">전체 보기</a></div>
-<ul><li><a href="notice-1.html"><b>송구영신예배와 새해 첫 주일 안내</b><span>12.27</span></a></li><li><a href="notice-3.html"><b>이번 주 예배와 모임 안내</b><span>12.27</span></a></li><li><a href="notice-4.html"><b>찬양대와 관현악단 단원을 모십니다</b><span>12.26</span></a></li><li><a href="notice-5.html"><b>성탄절 예배에 함께해 주세요</b><span>12.23</span></a></li></ul></div>
-</div>
-</div></section>
+<section class="sec alt wC" id="worship"><div class=in><div class="mid rise"><span class="eye">WORSHIP</span><h2>온 회중이 한목소리로 찬송합니다</h2></div><div class="g3 ws rise"><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M13 17h22"/></svg><div><h3>주일예배 1부</h3><p class="t">일요일 오전 9시</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 36V11l22-4v25M17 36a5 5 0 1 1-10 0 5 5 0 0 1 10 0zM39 32a5 5 0 1 1-10 0 5 5 0 0 1 10 0z"/></svg><div><h3>주일예배 2부</h3><p class="t">일요일 오전 11시</p><small>본당, 수어 통역</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM33 22a5 5 0 1 0 0-10M6 39c0-7 4.5-12 11-12s11 5 11 12M32 27c6 0 10 4.500 10 11"/></svg><div><h3>주일 저녁예배</h3><p class="t">일요일 저녁 7시</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M39 29A17 17 0 1 1 20 8a14 14 0 0 0 19 21z"/></svg><div><h3>수요예배</h3><p class="t">수요일 저녁 7시 30분</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5c2 8 12 13 12 24a12 12 0 0 1-24 0c0-5 3-8 5-11 1 4 3 5 4 5 2-5 0-11 3-18z"/></svg><div><h3>금요기도회</h3><p class="t">금요일 저녁 8시 30분</p><small>본당</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 32a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM24 5v5M24 38v5M5 24h5M38 24h5M11 11l3 3M34 34l3 3M37 11l-3 3M14 34l-3 3"/></svg><div><h3>새벽기도회</h3><p class="t">월-토 오전 5시 30분</p><small>소예배실</small></div></div></div></div></section>
 
-<section class="sec alt" id="welcome"><div class="in">
-<div class="mid rise"><span class="eye">WELCOME</span><h2>처음 오시는 분을 환영합니다</h2></div>
-<ol class="steps rise"><li><span>1</span><h3>1층 로비</h3><p>예배 시작 10분 전까지 오시면 안내위원이 맞이합니다.</p></li><li><span>2</span><h3>예배</h3><p>주보와 찬송가를 드리고 자리까지 모십니다.</p></li><li><span>3</span><h3>새가족실</h3><p>예배 뒤 담임목사와 인사를 나눕니다.</p></li><li><span>4</span><h3>새가족 교육</h3><p>주일 오후 1시, 5주 과정을 마치면 구역에 속합니다.</p></li></ol>
-</div></section>
+<section class="sec cA" id="group"><div class=in><div class="mid rise"><span class="eye">COMMUNITY</span><h2>함께 예배하고, 함께 배웁니다</h2></div><div class="g3 c n3 rise"><div><div class="pic sq"><img src="assets/img/kids.jpg" alt="교회학교" loading="lazy"></div><div class="tx"><h3>교회학교</h3><p>영아부부터 초등부까지 주일 오전 11시에 부서별로 모입니다.</p></div></div><div><div class="pic sq"><img src="assets/img/youth.jpg" alt="중고등부, 청년부" loading="lazy"></div><div class="tx"><h3>중고등부, 청년부</h3><p>예배 뒤 둘러앉아 서로를 위해 기도합니다.</p></div></div><div><div class="pic sq"><img src="assets/img/choir.jpg" alt="찬양대" loading="lazy"></div><div class="tx"><h3>찬양대</h3><p>1부와 2부 예배를 섬깁니다. 주일 예배 뒤에 연습합니다.</p></div></div></div></div></section>
 
-<section class="dark"><div class="in rise">
-<span class="eye">THE WORD</span><h2>새 노래로 여호와께 노래하라 온 땅이여 여호와께 노래할찌어다</h2><p class="ref">시편 96편 1절</p><p class="txt">기쁜 날에도 지친 날에도, 하나님 앞에 드릴 노래가 있습니다.</p>
-<a class="btn" href="sermon.html">설교 보러 가기</a>
-</div></section>
+<section class="sec alt sA" id="welcome"><div class=in><div class="mid rise"><span class="eye">WELCOME</span><h2>처음 오시는 분을 환영합니다</h2></div><ol class="steps rise"><li><span>1</span><h3>1층 로비</h3><p>예배 시작 10분 전까지 오시면 안내위원이 맞이합니다.</p></li><li><span>2</span><h3>예배</h3><p>주보와 찬송가를 드리고 자리까지 모십니다.</p></li><li><span>3</span><h3>새가족실</h3><p>예배 뒤 담임목사와 인사를 나눕니다.</p></li><li><span>4</span><h3>새가족 교육</h3><p>주일 오후 1시, 5주 과정을 마치면 구역에 속합니다.</p></li></ol></div></section>
 
-<section class="sec" id="space"><div class="in">
-<div class="mid rise"><span class="eye">OUR CHURCH</span><h2>빛이 드는 하얀 본당</h2></div>
-<ul class="gal n5 rise"><li><button type="button" aria-label="주일예배 사진 크게 보기"><img src="assets/img/hero-poster.jpg" alt="주일예배" loading="lazy"><span>주일예배</span></button></li><li><button type="button" aria-label="할아버지와 손녀 사진 크게 보기"><img src="assets/img/child.jpg" alt="할아버지와 손녀" loading="lazy"><span>할아버지와 손녀</span></button></li><li><button type="button" aria-label="1층 로비 사진 크게 보기"><img src="assets/img/welcome.jpg" alt="1층 로비" loading="lazy"><span>1층 로비</span></button></li><li><button type="button" aria-label="성찬 예배 사진 크게 보기"><img src="assets/img/communion.jpg" alt="성찬 예배" loading="lazy"><span>성찬 예배</span></button></li><li><button type="button" aria-label="해외 선교 사진 크게 보기"><img src="assets/img/mission.jpg" alt="해외 선교" loading="lazy"><span>해외 선교</span></button></li></ul>
-</div></section>
+<section class="sec gA" id="space"><div class=in><div class="mid rise"><span class="eye">OUR CHURCH</span><h2>빛이 드는 하얀 본당</h2></div><ul class="gal n5 rise"><li><button type="button" aria-label="주일예배 사진 크게 보기"><img src="assets/img/hero-poster.jpg" alt="주일예배" loading="lazy"><span>주일예배</span></button></li><li><button type="button" aria-label="할아버지와 손녀 사진 크게 보기"><img src="assets/img/child.jpg" alt="할아버지와 손녀" loading="lazy"><span>할아버지와 손녀</span></button></li><li><button type="button" aria-label="1층 로비 사진 크게 보기"><img src="assets/img/welcome.jpg" alt="1층 로비" loading="lazy"><span>1층 로비</span></button></li><li><button type="button" aria-label="성찬 예배 사진 크게 보기"><img src="assets/img/communion.jpg" alt="성찬 예배" loading="lazy"><span>성찬 예배</span></button></li><li><button type="button" aria-label="해외 선교 사진 크게 보기"><img src="assets/img/mission.jpg" alt="해외 선교" loading="lazy"><span>해외 선교</span></button></li></ul></div></section>
+
 <dialog aria-label="사진 크게 보기"><img src="assets/img/favicon.svg" alt=""><div><button type="button" data-step="-1">이전</button><p></p><button type="button" data-step="1">다음</button><button type="button" data-close>닫기</button></div></dialog>
 
-<section class="cta" id="come"><div class="in rise">
-<h2>함께 예배드려요</h2><p class="txt">처음 오시는 분을 기쁘게 맞이하겠습니다.</p>
-<div class="btns"><a class="btn on" href="tel:020000000">전화 02-000-0000</a><a class="btn" href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡 문의</a></div>
-<dl class="way"><div><dt>예배</dt><dd>주일예배 오전 9시, 11시</dd></div><div><dt>주소</dt><dd>솔바람로 150, 도서관 정류장 앞</dd></div><div><dt>오시는 길</dt><dd>도서관 정류장에서 걸어서 2분입니다.</dd></div><div><dt>주차</dt><dd>교회 지하 60대, 주일에는 도서관 주차장도 함께 씁니다.</dd></div></dl>
-<p style="margin-top:22px"><a class="more" href="https://map.naver.com/" target="_blank" rel="noopener">네이버 지도로 찾기</a></p>
+<section class="cta eA" id="come"><div class="in rise">
+<div><h2>함께 예배드려요</h2><p class="txt">처음 오시는 분을 기쁘게 맞이하겠습니다.</p>
+<div class="btns"><a class="btn on" href="tel:020000000">전화 02-000-0000</a><a class="btn" href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡 문의</a></div></div>
+<div><dl class="way"><div><dt>예배</dt><dd>주일예배 오전 9시, 11시</dd></div><div><dt>주소</dt><dd>솔바람로 150, 도서관 정류장 앞</dd></div><div><dt>오시는 길</dt><dd>도서관 정류장에서 걸어서 2분입니다.</dd></div><div><dt>주차</dt><dd>교회 지하 60대, 주일에는 도서관 주차장도 함께 씁니다.</dd></div></dl>
+<p class="map"><a class="more" href="https://map.naver.com/" target="_blank" rel="noopener">네이버 지도로 찾기</a></p></div>
 </div></section>
 </main>
 <footer class="foot"><div class="in">

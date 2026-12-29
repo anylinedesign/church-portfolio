@@ -21,7 +21,7 @@
   if (matchMedia('(prefers-reduced-motion: no-preference)').matches) document.documentElement.classList.add('motion');
 </script>
 </head>
-<body>
+<body class="plain tl">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="top"><div class="in">
 <a class="logo" href="#main"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M13 17h22"/></svg>먼길한인교회</a>
@@ -30,76 +30,40 @@
 <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><i></i></button>
 </div></header>
 <main id="main">
-<section class="hero" aria-label="먼길한인교회">
-<video muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/video/hero.mp4" type="video/mp4"></video>
+<section class="hero hC" aria-label="먼길한인교회">
+<div class="vid"><video muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/video/hero.mp4" type="video/mp4"></video><button class="film" type="button">영상 멈춤</button></div>
 <div class="in">
-<span class="badge" style="--i:0">Sunday Worship 11:00 AM</span>
-<h1 style="--i:1">먼길한인교회</h1>
-<p class="lead" style="--i:2">여호와께서 너의 출입을 지금부터 영원까지 지키시리로다</p>
+<div><span class="badge" style="--i:0">Sunday Worship 11:00 AM</span>
+<h1 style="--i:1">먼길한인교회</h1></div>
+<div><p class="lead" style="--i:2">여호와께서 너의 출입을 지금부터 영원까지 지키시리로다</p>
 <p class="ref" style="--i:2">시편 121편 8절</p>
 <p class="note" style="--i:3">고향을 떠나온 유학생과 가족들이 한국어로 예배드립니다. 영어 통역이 있어 자녀와 배우자도 같은 말씀을 듣습니다.</p>
-<p class="loc" style="--i:4">121 Maple Street, Fairbrook, USA</p>
-<nav class="tags" style="--i:5" aria-label="바로 가기"><a href="#worship">예배안내</a><a href="#group">공동체</a><a href="sermon.html">설교 듣기</a><a href="bulletin.html">주보 보기</a><a href="#welcome">처음 오시는 분</a><a href="#come">오시는 길</a></nav>
+<p class="loc" style="--i:4">121 Maple Street, Fairbrook, USA</p><nav class="tags" style="--i:5" aria-label="바로 가기"><a href="#worship">예배안내</a><a href="#group">공동체</a><a href="sermon.html">설교 듣기</a><a href="bulletin.html">주보 보기</a><a href="#welcome">처음 오시는 분</a><a href="#come">오시는 길</a></nav></div>
 </div>
-<button class="film" type="button">영상 멈춤</button>
 </section>
 
-<section class="sec" id="about"><div class="in">
-<div class="two rise">
-<img class="face" src="assets/img/pastor.jpg" alt="먼길한인교회 담임목사 이도현" loading="lazy">
-<div><span class="eye">ABOUT US</span><h2>먼 길 오셨습니다</h2><p class="lead">저도 가방 두 개를 들고 이 문 앞에 섰습니다. 이름도 모르는 권사님이 입던 외투를 벗어 주셨습니다.</p><p class="txt">아브라함도, 룻도, 다니엘도 낯선 땅에서 살았습니다. 우리는 그 이야기를 남의 이야기로 읽지 않습니다. 이 땅에서도 하나님이 우리 하나님이심을 함께 고백하고 싶습니다.</p><p class="sign">담임목사 <b>이도현</b></p></div>
-</div>
-<div class="cv rise">
-<div class="cols">
-<div><h3>걸어온 길</h3><ul><li><b>1992</b>기숙사 거실에서 유학생 예배 시작</li><li><b>2001</b>지금의 흰 예배당으로 이전</li><li><b>2006</b>토요 한글학교 개교</li><li><b>2015</b>영어 예배 시작</li></ul></div>
-<div><h3>힘쓰는 일</h3><ul><li class="dot">모국어로 드리는 예배</li><li class="dot">두 언어로 듣는 한 말씀</li><li class="dot">새로 온 이웃의 정착 돕기</li><li class="dot">자녀를 위한 한글학교</li></ul></div>
-</div>
-<div class="acc"><details><summary>우리가 믿는 것 What We Believe</summary><ul><li class="one">모든 땅과 모든 민족을 지으신 하나님 아버지를 믿습니다.</li><li class="one">우리에게 오셔서 십자가에서 죽으시고 부활하신 예수 그리스도를 믿습니다.</li><li class="one">서로 다른 말을 하는 사람을 한 교회로 부르시는 성령을 믿습니다.</li><li class="one">예배 때 사도신경을 두 언어로 고백합니다. 소속 교단: 교단 이름이 들어갈 자리</li></ul></details><details><summary>도착 첫 주 도움 First Week</summary><ul><li><b>공항 마중</b><span>비행기 편명을 보내 주시면 숙소까지 모셔다 드립니다</span></li><li><b>전화와 은행</b><span>먼저 해 본 교우가 함께 갑니다</span></li><li><b>장보기</b><span>한국 마트까지 함께 다녀옵니다</span></li><li><b>겨울옷</b><span>외투와 장화를 빌려 드립니다</span></li></ul></details><details><summary>한글학교 Korean School</summary><ul><li><b>수업</b><span>토요일 오전 10시부터 낮 1시까지</span></li><li><b>반</b><span>다섯 살부터 어른까지 다섯 반입니다</span></li></ul></details><details><summary>세례와 성찬 Sacraments</summary><ul><li><b>성찬</b><span>매달 첫 주일, 두 언어로 같은 떡을 받습니다</span></li><li><b>세례</b><span>부활절과 성탄절에 베풉니다</span></li></ul></details></div>
-</div>
-</div></section>
+<section class="sec alt sC" id="welcome"><div class=in><div class="mid rise"><span class="eye">WELCOME</span><h2>처음 오시는 분을 환영합니다</h2></div><ol class="steps rise"><li><span>1</span><h3>연락</h3><p>오시는 날이나 비행기 편명을 카카오톡으로 알려 주세요.</p></li><li><span>2</span><h3>마중</h3><p>공항이나 숙소로 모시러 갑니다. 비용은 받지 않습니다.</p></li><li><span>3</span><h3>예배</h3><p>입구에서 통역 이어폰과 두 언어 주보를 받으세요.</p></li><li><span>4</span><h3>점심</h3><p>예배 뒤 한 상에 둘러앉아 이름을 나눕니다.</p></li></ol></div></section>
 
-<section class="sec" id="worship" style="padding-top:0"><div class="in">
-<div class="mid rise"><span class="eye">WORSHIP</span><h2>한국어로 기도하고 찬송합니다</h2></div>
-<div class="g3 ws rise"><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M13 17h22"/></svg><div><h3>주일 예배</h3><p class="t">일요일 오전 11시</p><small>한국어, 영어 통역</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 42a18 18 0 1 0 0-36 18 18 0 0 0 0 36zM6 24h36M24 6c-11 11-11 25 0 36M24 6c11 11 11 25 0 36"/></svg><div><h3>English Service</h3><p class="t">Sunday 9:30 AM</p><small>Main Chapel</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 20a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM12 42c0-9 5-15 12-15s12 6 12 15M20 34h8"/></svg><div><h3>어린이 예배</h3><p class="t">일요일 오전 11시</p><small>두 언어로 함께</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M39 29A17 17 0 1 1 20 8a14 14 0 0 0 19 21z"/></svg><div><h3>수요 온라인 기도</h3><p class="t">수요일 저녁 8시 30분</p><small>화면으로 만나 한 시간</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM33 22a5 5 0 1 0 0-10M6 39c0-7 4.5-12 11-12s11 5 11 12M32 27c6 0 10 4.500 10 11"/></svg><div><h3>금요 성경 모임</h3><p class="t">금요일 저녁 7시</p><small>식사 뒤 말씀 나눔</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17h25v13a10 10 0 0 1-10 10h-5A10 10 0 0 1 9 30zM34 20h3a5 5 0 0 1 0 11h-3M17 6v5M26 6v5"/></svg><div><h3>주일 점심</h3><p class="t">일요일 낮 12시 30분</p><small>국이 있는 밥상</small></div></div></div>
-</div></section>
+<section class="sec aA" id="about"><div class=in><div class="two rise"><img class="face" src="assets/img/pastor.jpg" alt="먼길한인교회 담임목사 이도현" loading="lazy"><div><span class="eye">ABOUT US</span><h2>먼 길 오셨습니다</h2><p class="lead">저도 가방 두 개를 들고 이 문 앞에 섰습니다. 이름도 모르는 권사님이 입던 외투를 벗어 주셨습니다.</p><p class="txt">아브라함도, 룻도, 다니엘도 낯선 땅에서 살았습니다. 우리는 그 이야기를 남의 이야기로 읽지 않습니다. 이 땅에서도 하나님이 우리 하나님이심을 함께 고백하고 싶습니다.</p><p class="sign">담임목사 <b>이도현</b></p></div></div>
+<div class="cv rise"><div class="cols"><div><h3>걸어온 길</h3><ul><li><b>1992</b>기숙사 거실에서 유학생 예배 시작</li><li><b>2001</b>지금의 흰 예배당으로 이전</li><li><b>2006</b>토요 한글학교 개교</li><li><b>2015</b>영어 예배 시작</li></ul></div><div><h3>힘쓰는 일</h3><ul><li class=dot>모국어로 드리는 예배</li><li class=dot>두 언어로 듣는 한 말씀</li><li class=dot>새로 온 이웃의 정착 돕기</li><li class=dot>자녀를 위한 한글학교</li></ul></div></div><div class="acc"><details><summary>우리가 믿는 것 What We Believe</summary><ul><li class="one">모든 땅과 모든 민족을 지으신 하나님 아버지를 믿습니다.</li><li class="one">우리에게 오셔서 십자가에서 죽으시고 부활하신 예수 그리스도를 믿습니다.</li><li class="one">서로 다른 말을 하는 사람을 한 교회로 부르시는 성령을 믿습니다.</li><li class="one">예배 때 사도신경을 두 언어로 고백합니다. 소속 교단: 교단 이름이 들어갈 자리</li></ul></details><details><summary>도착 첫 주 도움 First Week</summary><ul><li><b>공항 마중</b><span>비행기 편명을 보내 주시면 숙소까지 모셔다 드립니다</span></li><li><b>전화와 은행</b><span>먼저 해 본 교우가 함께 갑니다</span></li><li><b>장보기</b><span>한국 마트까지 함께 다녀옵니다</span></li><li><b>겨울옷</b><span>외투와 장화를 빌려 드립니다</span></li></ul></details><details><summary>한글학교 Korean School</summary><ul><li><b>수업</b><span>토요일 오전 10시부터 낮 1시까지</span></li><li><b>반</b><span>다섯 살부터 어른까지 다섯 반입니다</span></li></ul></details><details><summary>세례와 성찬 Sacraments</summary><ul><li><b>성찬</b><span>매달 첫 주일, 두 언어로 같은 떡을 받습니다</span></li><li><b>세례</b><span>부활절과 성탄절에 베풉니다</span></li></ul></details></div></div></div></section>
 
-<section class="sec alt" id="group"><div class="in">
-<div class="mid rise"><span class="eye">COMMUNITY</span><h2>낯선 땅에서 한 식구가 됩니다</h2></div>
-<div class="g3 c n3 rise"><div><div class="pic sq"><img src="assets/img/market.jpg" alt="유학생 모임" loading="lazy"></div><h3>유학생 모임</h3><p>금요일 저녁에 밥을 먹고 성경을 읽습니다. 장보기도 함께 갑니다.</p></div><div><div class="pic sq"><img src="assets/img/pray.jpg" alt="가정 모임" loading="lazy"></div><h3>가정 모임</h3><p>학교와 병원 일을 돕고 집에서 드리는 예배를 함께 시작합니다.</p></div><div><div class="pic sq"><img src="assets/img/school.jpg" alt="한글학교" loading="lazy"></div><h3>한글학교</h3><p>시편 한 편을 한국어로 외우며 학기를 마칩니다.</p></div></div>
-</div></section>
+<section class="sec alt wA" id="worship"><div class=in><div class="mid rise"><span class="eye">WORSHIP</span><h2>한국어로 기도하고 찬송합니다</h2></div><div class="g3 ws rise"><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M13 17h22"/></svg><div><h3>주일 예배</h3><p class="t">일요일 오전 11시</p><small>한국어, 영어 통역</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 42a18 18 0 1 0 0-36 18 18 0 0 0 0 36zM6 24h36M24 6c-11 11-11 25 0 36M24 6c11 11 11 25 0 36"/></svg><div><h3>English Service</h3><p class="t">Sunday 9:30 AM</p><small>Main Chapel</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 20a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM12 42c0-9 5-15 12-15s12 6 12 15M20 34h8"/></svg><div><h3>어린이 예배</h3><p class="t">일요일 오전 11시</p><small>두 언어로 함께</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M39 29A17 17 0 1 1 20 8a14 14 0 0 0 19 21z"/></svg><div><h3>수요 온라인 기도</h3><p class="t">수요일 저녁 8시 30분</p><small>화면으로 만나 한 시간</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM33 22a5 5 0 1 0 0-10M6 39c0-7 4.5-12 11-12s11 5 11 12M32 27c6 0 10 4.500 10 11"/></svg><div><h3>금요 성경 모임</h3><p class="t">금요일 저녁 7시</p><small>식사 뒤 말씀 나눔</small></div></div><div class="w"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17h25v13a10 10 0 0 1-10 10h-5A10 10 0 0 1 9 30zM34 20h3a5 5 0 0 1 0 11h-3M17 6v5M26 6v5"/></svg><div><h3>주일 점심</h3><p class="t">일요일 낮 12시 30분</p><small>국이 있는 밥상</small></div></div></div></div></section>
 
-<section class="sec" id="word"><div class="in">
-<div class="mid rise"><span class="eye">SERMON &amp; NEWS</span><h2>말씀과 소식을 전합니다</h2></div>
-<div class="g3 c sermons rise"><a href="sermon-1.html"><div class="pic wide"><img src="assets/img/sermon-1.jpg" alt="" loading="lazy"></div><h3>여기까지 인도하신 길</h3><p>창세기 28:10-17 · 이도현 목사</p><span class="more">설교 보기</span></a><a href="sermon-3.html"><div class="pic wide"><img src="assets/img/sermon-3.jpg" alt="" loading="lazy"></div><h3>머물 곳이 없던 가족</h3><p>마태복음 2:13-23 · 이도현 목사</p><span class="more">설교 보기</span></a><a href="sermon-5.html"><div class="pic wide"><img src="assets/img/sermon-5.jpg" alt="" loading="lazy"></div><h3>내 백성이 되리라</h3><p>룻기 1:6-18 · 이도현 목사</p><span class="more">설교 보기</span></a></div>
-<div class="news rise">
-<div class="box"><div><h3>이번 주 주보</h3><a class="more" href="bulletin.html">전체 보기</a></div>
-<a class="ju" href="bulletin-1.html"><img src="assets/img/bulletin-1a.jpg" alt="" loading="lazy"><span><b>2026년 12월 27일</b><span>제35권 52호<br>창세기 28:10-17</span></span></a></div>
-<div class="box"><div><h3>공지사항</h3><a class="more" href="notice.html">전체 보기</a></div>
-<ul><li><a href="notice-1.html"><b>송구영신예배와 새해 첫 주일 안내</b><span>12.27</span></a></li><li><a href="notice-3.html"><b>이번 주 예배와 모임 안내</b><span>12.27</span></a></li><li><a href="notice-4.html"><b>봄 학기 공항 마중 봉사자를 모십니다</b><span>12.26</span></a></li><li><a href="notice-5.html"><b>성탄절 예배에 함께해 주세요</b><span>12.23</span></a></li></ul></div>
-</div>
-</div></section>
+<section class="sec cB" id="group"><div class=in><div class="mid rise"><span class="eye">COMMUNITY</span><h2>낯선 땅에서 한 식구가 됩니다</h2></div><div class="g3 c n3 rise"><div><div class="pic sq"><img src="assets/img/market.jpg" alt="유학생 모임" loading="lazy"></div><div class="tx"><h3>유학생 모임</h3><p>금요일 저녁에 밥을 먹고 성경을 읽습니다. 장보기도 함께 갑니다.</p></div></div><div><div class="pic sq"><img src="assets/img/pray.jpg" alt="가정 모임" loading="lazy"></div><div class="tx"><h3>가정 모임</h3><p>학교와 병원 일을 돕고 집에서 드리는 예배를 함께 시작합니다.</p></div></div><div><div class="pic sq"><img src="assets/img/school.jpg" alt="한글학교" loading="lazy"></div><div class="tx"><h3>한글학교</h3><p>시편 한 편을 한국어로 외우며 학기를 마칩니다.</p></div></div></div></div></section>
 
-<section class="sec alt" id="welcome"><div class="in">
-<div class="mid rise"><span class="eye">WELCOME</span><h2>처음 오시는 분을 환영합니다</h2></div>
-<ol class="steps rise"><li><span>1</span><h3>연락</h3><p>오시는 날이나 비행기 편명을 카카오톡으로 알려 주세요.</p></li><li><span>2</span><h3>마중</h3><p>공항이나 숙소로 모시러 갑니다. 비용은 받지 않습니다.</p></li><li><span>3</span><h3>예배</h3><p>입구에서 통역 이어폰과 두 언어 주보를 받으세요.</p></li><li><span>4</span><h3>점심</h3><p>예배 뒤 한 상에 둘러앉아 이름을 나눕니다.</p></li></ol>
-</div></section>
+<section class="sec alt nA" id="word"><div class=in><div class="mid rise"><span class="eye">SERMON &amp; NEWS</span><h2>말씀과 소식을 전합니다</h2></div><div class="g3 c sermons rise"><a href="sermon-1.html"><div class="pic wide"><img src="assets/img/sermon-1.jpg" alt="" loading="lazy"></div><div class="tx"><h3>여기까지 인도하신 길</h3><p>창세기 28:10-17 · 이도현 목사</p><p class="sm">낯선 땅에서 잠든 야곱에게 하나님이 찾아오셨습니다.</p><span class="more">설교 보기</span></div></a><a href="sermon-3.html"><div class="pic wide"><img src="assets/img/sermon-3.jpg" alt="" loading="lazy"></div><div class="tx"><h3>머물 곳이 없던 가족</h3><p>마태복음 2:13-23 · 이도현 목사</p><p class="sm">애굽으로 피한 예수님의 가족도 나그네였습니다.</p><span class="more">설교 보기</span></div></a><a href="sermon-5.html"><div class="pic wide"><img src="assets/img/sermon-5.jpg" alt="" loading="lazy"></div><div class="tx"><h3>내 백성이 되리라</h3><p>룻기 1:6-18 · 이도현 목사</p><p class="sm">룻은 낯선 땅으로 가는 길에서 하나님을 만났습니다.</p><span class="more">설교 보기</span></div></a></div><div class="news rise"><div class="box jb"><div><h3>이번 주 주보</h3><a class="more" href="bulletin.html">전체 보기</a></div><a class="ju" href="bulletin-1.html"><img src="assets/img/bulletin-1a.jpg" alt="" loading="lazy"><span><b>2026년 12월 27일</b><span>제35권 52호<br>창세기 28:10-17</span></span></a></div><div class="box"><div><h3>공지사항</h3><a class="more" href="notice.html">전체 보기</a></div><ul><li><a href="notice-1.html"><b>송구영신예배와 새해 첫 주일 안내</b><span>12.27</span></a></li><li><a href="notice-3.html"><b>이번 주 예배와 모임 안내</b><span>12.27</span></a></li><li><a href="notice-4.html"><b>봄 학기 공항 마중 봉사자를 모십니다</b><span>12.26</span></a></li><li><a href="notice-5.html"><b>성탄절 예배에 함께해 주세요</b><span>12.23</span></a></li></ul></div></div></div></section>
 
-<section class="dark"><div class="in rise">
-<span class="eye">THE WORD</span><h2>나의 도움이 천지를 지으신 여호와에게서로다</h2><p class="ref">시편 121편 2절</p><p class="txt">하루 종일 다른 말로 버틴 당신에게, 모국어로 드리는 예배가 쉼이 되기를 바랍니다.</p>
-<a class="btn" href="sermon.html">설교 보러 가기</a>
-</div></section>
+<section class="sec gA" id="space"><div class=in><div class="mid rise"><span class="eye">OUR CHURCH</span><h2>Maple Street의 흰 예배당</h2></div><ul class="gal n5 rise"><li><button type="button" aria-label="교회 앞 잔디밭 사진 크게 보기"><img src="assets/img/chapel.jpg" alt="교회 앞 잔디밭" loading="lazy"><span>교회 앞 잔디밭</span></button></li><li><button type="button" aria-label="공항 마중 사진 크게 보기"><img src="assets/img/airport.jpg" alt="공항 마중" loading="lazy"><span>공항 마중</span></button></li><li><button type="button" aria-label="이사 돕기 사진 크게 보기"><img src="assets/img/familyh.jpg" alt="이사 돕기" loading="lazy"><span>이사 돕기</span></button></li><li><button type="button" aria-label="주일 예배 사진 크게 보기"><img src="assets/img/hero-poster.jpg" alt="주일 예배" loading="lazy"><span>주일 예배</span></button></li><li><button type="button" aria-label="주일 점심 사진 크게 보기"><img src="assets/img/lunch.jpg" alt="주일 점심" loading="lazy"><span>주일 점심</span></button></li></ul></div></section>
 
-<section class="sec" id="space"><div class="in">
-<div class="mid rise"><span class="eye">OUR CHURCH</span><h2>Maple Street의 흰 예배당</h2></div>
-<ul class="gal n5 rise"><li><button type="button" aria-label="교회 앞 잔디밭 사진 크게 보기"><img src="assets/img/chapel.jpg" alt="교회 앞 잔디밭" loading="lazy"><span>교회 앞 잔디밭</span></button></li><li><button type="button" aria-label="공항 마중 사진 크게 보기"><img src="assets/img/airport.jpg" alt="공항 마중" loading="lazy"><span>공항 마중</span></button></li><li><button type="button" aria-label="이사 돕기 사진 크게 보기"><img src="assets/img/familyh.jpg" alt="이사 돕기" loading="lazy"><span>이사 돕기</span></button></li><li><button type="button" aria-label="주일 예배 사진 크게 보기"><img src="assets/img/hero-poster.jpg" alt="주일 예배" loading="lazy"><span>주일 예배</span></button></li><li><button type="button" aria-label="주일 점심 사진 크게 보기"><img src="assets/img/lunch.jpg" alt="주일 점심" loading="lazy"><span>주일 점심</span></button></li></ul>
-</div></section>
+<section class="dark vA" id="verse"><div class="in rise"><div><span class="eye">THE WORD</span><h2>나의 도움이 천지를 지으신 여호와에게서로다</h2><p class="ref">시편 121편 2절</p></div><div><p class="txt">하루 종일 다른 말로 버틴 당신에게, 모국어로 드리는 예배가 쉼이 되기를 바랍니다.</p><a class="btn" href="sermon.html">설교 보러 가기</a></div></div></section>
+
 <dialog aria-label="사진 크게 보기"><img src="assets/img/favicon.svg" alt=""><div><button type="button" data-step="-1">이전</button><p></p><button type="button" data-step="1">다음</button><button type="button" data-close>닫기</button></div></dialog>
 
-<section class="cta" id="come"><div class="in rise">
-<h2>도착하시는 날을 알려 주세요</h2><p class="txt">We would love to meet you. 한국어로도 영어로도 편하게 연락하세요.</p>
-<div class="btns"><a class="btn on" href="tel:0000000000">전화 000-000-0000</a><a class="btn" href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡 문의</a></div>
-<dl class="way"><div><dt>예배</dt><dd>Sunday Worship 11:00 AM</dd></div><div><dt>주소</dt><dd>121 Maple Street, Fairbrook, USA</dd></div><div><dt>오시는 길</dt><dd>대학 셔틀버스 Maple Street 정류장에서 걸어서 3분입니다.</dd></div><div><dt>주차</dt><dd>예배당 뒤 잔디밭 옆 주차장</dd></div></dl>
-<p style="margin-top:22px"><a class="more" href="https://maps.google.com/" target="_blank" rel="noopener">구글 지도로 찾기</a></p>
+<section class="cta eB" id="come"><div class="in rise">
+<div><h2>도착하시는 날을 알려 주세요</h2><p class="txt">We would love to meet you. 한국어로도 영어로도 편하게 연락하세요.</p>
+<div class="btns"><a class="btn on" href="tel:0000000000">전화 000-000-0000</a><a class="btn" href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오톡 문의</a></div></div>
+<div><dl class="way"><div><dt>예배</dt><dd>Sunday Worship 11:00 AM</dd></div><div><dt>주소</dt><dd>121 Maple Street, Fairbrook, USA</dd></div><div><dt>오시는 길</dt><dd>대학 셔틀버스 Maple Street 정류장에서 걸어서 3분입니다.</dd></div><div><dt>주차</dt><dd>예배당 뒤 잔디밭 옆 주차장</dd></div></dl>
+<p class="map"><a class="more" href="https://maps.google.com/" target="_blank" rel="noopener">구글 지도로 찾기</a></p></div>
 </div></section>
 </main>
 <footer class="foot"><div class="in">

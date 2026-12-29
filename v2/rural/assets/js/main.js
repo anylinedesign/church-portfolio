@@ -54,6 +54,9 @@
     box.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') show(at + 1); if (e.key === 'ArrowLeft') show(at - 1); });
   }
 
+  /* 사진 옆으로 넘기기 */
+  $$('.arrows button').forEach((b) => b.addEventListener('click', () => $('.gal').scrollBy({ left: Number(b.dataset.dir) * Math.min(660, innerWidth * .8), behavior: motion ? 'smooth' : 'auto' })));
+
   /* 게시판 목록: 형식 바꾸기, 구분, 검색, 쪽 나눔 */
   const list = $('.posts');
   if (list) {
